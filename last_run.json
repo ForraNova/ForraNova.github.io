@@ -1,12 +1,12 @@
 {
-    "last_update": "November 29, 2026 | 11:19 AM",
+    "last_update": "November 29, 2026 | 07:49 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[11:19:43] SUCCESS: Machine Learning (3 found)",
-        "[11:19:46] SUCCESS: Front-End / React (3 found)",
-        "[11:19:48] SUCCESS: Writing / Creative (3 found)",
-        "[11:19:51] SUCCESS: Virtual Assistant (0 found)"
+        "[19:49:22] SUCCESS: Machine Learning (3 found)",
+        "[19:49:25] SUCCESS: Front-End / React (3 found)",
+        "[19:49:27] SUCCESS: Writing / Creative (3 found)",
+        "[19:49:30] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Developer Relations Lead",
+                    "link": "https://jobspresso.co/job/developer-relations-lead-restate/"
+                },
+                {
                     "position": "Associate Creative Director, Copy",
                     "link": "https://jobspresso.co/job/associate-creative-director-copy-constant-contact/"
                 },
                 {
                     "position": "Sr. Content Creator, AP Business and Personal Finance",
                     "link": "https://jobspresso.co/job/sr-content-creator-ap-business-and-personal-finance-khan-academy/"
-                },
-                {
-                    "position": "Japanese Translator",
-                    "link": "https://jobspresso.co/job/japanese-translator-chess-com/"
                 }
             ]
         },
