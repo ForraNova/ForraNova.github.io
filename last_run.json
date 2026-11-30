@@ -1,12 +1,12 @@
 {
-    "last_update": "November 29, 2026 | 07:49 PM",
+    "last_update": "November 30, 2026 | 02:25 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[19:49:22] SUCCESS: Machine Learning (3 found)",
-        "[19:49:25] SUCCESS: Front-End / React (3 found)",
-        "[19:49:27] SUCCESS: Writing / Creative (3 found)",
-        "[19:49:30] SUCCESS: Virtual Assistant (0 found)"
+        "[02:25:09] SUCCESS: Machine Learning (3 found)",
+        "[02:25:12] SUCCESS: Front-End / React (3 found)",
+        "[02:25:14] SUCCESS: Writing / Creative (3 found)",
+        "[02:25:18] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Market Commentary Writer + Social Editor",
+                    "link": "https://jobspresso.co/job/market-commentary-writer-social-editor-wealthfront/"
+                },
+                {
                     "position": "Developer Relations Lead",
                     "link": "https://jobspresso.co/job/developer-relations-lead-restate/"
                 },
                 {
                     "position": "Associate Creative Director, Copy",
                     "link": "https://jobspresso.co/job/associate-creative-director-copy-constant-contact/"
-                },
-                {
-                    "position": "Sr. Content Creator, AP Business and Personal Finance",
-                    "link": "https://jobspresso.co/job/sr-content-creator-ap-business-and-personal-finance-khan-academy/"
                 }
             ]
         },
