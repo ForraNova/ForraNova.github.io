@@ -1,12 +1,12 @@
 {
-    "last_update": "December 01, 2026 | 05:25 AM",
+    "last_update": "December 02, 2026 | 12:49 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[05:24:57] SUCCESS: Machine Learning (3 found)",
-        "[05:25:00] SUCCESS: Front-End / React (3 found)",
-        "[05:25:02] SUCCESS: Writing / Creative (3 found)",
-        "[05:25:06] SUCCESS: Virtual Assistant (0 found)"
+        "[00:48:49] SUCCESS: Machine Learning (3 found)",
+        "[00:48:52] SUCCESS: Front-End / React (3 found)",
+        "[00:48:55] SUCCESS: Writing / Creative (3 found)",
+        "[00:48:58] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "AI Content Reviewer Video Annotation",
-                    "link": "https://remoteok.com/remote-jobs/remote-ai-content-reviewer-video-annotation-imerit-1137686"
+                    "position": "Market Specialist",
+                    "link": "https://remoteok.com/remote-jobs/remote-market-specialist-quinto-1138383"
                 },
                 {
-                    "position": "Senior Data Engineer",
-                    "link": "https://remoteok.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229"
+                    "position": "AI Content Reviewer Video Annotation",
+                    "link": "https://remoteok.com/remote-jobs/remote-ai-content-reviewer-video-annotation-imerit-1137686"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
-                    "position": "Developer Advocate",
-                    "link": "https://jobspresso.co/job/developer-advocate-elevenlabs/"
+                    "position": "Japanese Multimedia Content Reviewer (Music)",
+                    "link": "https://jobspresso.co/job/japanese-multimedia-content-reviewer-music-welo-global/"
                 },
                 {
-                    "position": "Market Commentary Writer + Social Editor",
-                    "link": "https://jobspresso.co/job/market-commentary-writer-social-editor-wealthfront/"
+                    "position": "Japanese Multimedia Content Reviewer (Apps/Gaming)",
+                    "link": "https://jobspresso.co/job/japanese-multimedia-content-reviewer-apps-gaming-welo-global/"
                 },
                 {
-                    "position": "Developer Relations Lead",
-                    "link": "https://jobspresso.co/job/developer-relations-lead-restate/"
+                    "position": "Senior Developer Advocate, OpenTelemetry",
+                    "link": "https://jobspresso.co/job/senior-developer-advocate-opentelemetry-datadog/"
                 }
             ]
         },
