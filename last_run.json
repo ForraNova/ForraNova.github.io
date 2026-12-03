@@ -1,12 +1,12 @@
 {
-    "last_update": "December 02, 2026 | 12:49 AM",
+    "last_update": "December 03, 2026 | 01:25 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[00:48:49] SUCCESS: Machine Learning (3 found)",
-        "[00:48:52] SUCCESS: Front-End / React (3 found)",
-        "[00:48:55] SUCCESS: Writing / Creative (3 found)",
-        "[00:48:58] SUCCESS: Virtual Assistant (0 found)"
+        "[01:25:25] SUCCESS: Machine Learning (3 found)",
+        "[01:25:28] SUCCESS: Front-End / React (3 found)",
+        "[01:25:30] SUCCESS: Writing / Creative (3 found)",
+        "[01:25:33] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
-                    "position": "Japanese Multimedia Content Reviewer (Music)",
-                    "link": "https://jobspresso.co/job/japanese-multimedia-content-reviewer-music-welo-global/"
+                    "position": "Principal, Executive Communications",
+                    "link": "https://jobspresso.co/job/principal-executive-communications-wikimedia-foundation/"
                 },
                 {
-                    "position": "Japanese Multimedia Content Reviewer (Apps/Gaming)",
-                    "link": "https://jobspresso.co/job/japanese-multimedia-content-reviewer-apps-gaming-welo-global/"
+                    "position": "Staff DX Engineer",
+                    "link": "https://jobspresso.co/job/staff-dx-engineer-render/"
                 },
                 {
-                    "position": "Senior Developer Advocate, OpenTelemetry",
-                    "link": "https://jobspresso.co/job/senior-developer-advocate-opentelemetry-datadog/"
+                    "position": "Sr Lead, Developer Education & Engagement",
+                    "link": "https://jobspresso.co/job/sr-lead-developer-education-and-engagement-chainguard/"
                 }
             ]
         },
