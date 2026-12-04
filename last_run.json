@@ -1,12 +1,12 @@
 {
-    "last_update": "December 04, 2026 | 03:50 AM",
+    "last_update": "December 04, 2026 | 02:19 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[03:50:48] SUCCESS: Machine Learning (3 found)",
-        "[03:50:51] SUCCESS: Front-End / React (3 found)",
-        "[03:50:53] SUCCESS: Writing / Creative (3 found)",
-        "[03:50:56] SUCCESS: Virtual Assistant (0 found)"
+        "[14:18:35] SUCCESS: Machine Learning (3 found)",
+        "[14:18:53] SUCCESS: Front-End / React (3 found)",
+        "[14:18:56] SUCCESS: Writing / Creative (3 found)",
+        "[14:18:59] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -21,8 +21,8 @@
                     "link": "https://remoteok.com/remote-jobs/remote-ai-content-reviewer-video-annotation-imerit-1137686"
                 },
                 {
-                    "position": "Senior Data Engineer",
-                    "link": "https://remoteok.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229"
+                    "position": "Project Manager-Retail Bank Preconstruction",
+                    "link": "https://remoteok.com/remote-jobs/remote-project-manager-retail-bank-preconstruction-turner-townsend-1138575"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Curation Internship \u2013 Summer 2027",
+                    "link": "https://jobspresso.co/job/curation-internship-summer-2027-opensesame/"
+                },
+                {
                     "position": "Principal, Executive Communications",
                     "link": "https://jobspresso.co/job/principal-executive-communications-wikimedia-foundation/"
                 },
                 {
                     "position": "Staff DX Engineer",
                     "link": "https://jobspresso.co/job/staff-dx-engineer-render/"
-                },
-                {
-                    "position": "Sr Lead, Developer Education & Engagement",
-                    "link": "https://jobspresso.co/job/sr-lead-developer-education-and-engagement-chainguard/"
                 }
             ]
         },
