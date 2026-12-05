@@ -1,12 +1,12 @@
 {
-    "last_update": "December 05, 2026 | 02:59 PM",
+    "last_update": "December 05, 2026 | 10:10 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[14:59:26] SUCCESS: Machine Learning (3 found)",
-        "[14:59:29] SUCCESS: Front-End / React (3 found)",
-        "[14:59:31] SUCCESS: Writing / Creative (3 found)",
-        "[14:59:34] SUCCESS: Virtual Assistant (0 found)"
+        "[22:10:02] SUCCESS: Machine Learning (3 found)",
+        "[22:10:04] SUCCESS: Front-End / React (3 found)",
+        "[22:10:07] SUCCESS: Writing / Creative (3 found)",
+        "[22:10:11] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Product Manager",
-                    "link": "https://remoteok.com/remote-jobs/remote-product-manager-euler-1138626"
+                    "position": "QA Lead, AI Quality Engineering",
+                    "link": "https://remoteok.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629"
                 },
                 {
-                    "position": "Training Specialist/Healthcare Education Trainer (Remote Opportunity)",
-                    "link": "https://remoteok.com/remote-jobs/remote-training-specialist-healthcare-education-trainer-remote-opportunity-mind-computing-1138625"
+                    "position": "Director, Strategy & Operations",
+                    "link": "https://remoteok.com/remote-jobs/remote-director-strategy-operations-urrly-1138628"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "HackerRank Creator Program",
+                    "link": "https://jobspresso.co/job/hackerrank-creator-program-hackerrank/"
+                },
+                {
                     "position": "Korean to Indonesian Lyrics Evaluator/Annotator",
                     "link": "https://jobspresso.co/job/korean-to-indonesian-lyrics-evaluator-annotator-welo-global/"
                 },
                 {
                     "position": "Developer Advocate",
                     "link": "https://jobspresso.co/job/developer-advocate-metabase/"
-                },
-                {
-                    "position": "Curation Internship \u2013 Summer 2027",
-                    "link": "https://jobspresso.co/job/curation-internship-summer-2027-opensesame/"
                 }
             ]
         },
