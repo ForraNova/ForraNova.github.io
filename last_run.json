@@ -1,12 +1,12 @@
 {
-    "last_update": "December 05, 2026 | 10:10 PM",
+    "last_update": "December 06, 2026 | 04:59 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[22:10:02] SUCCESS: Machine Learning (3 found)",
-        "[22:10:04] SUCCESS: Front-End / React (3 found)",
-        "[22:10:07] SUCCESS: Writing / Creative (3 found)",
-        "[22:10:11] SUCCESS: Virtual Assistant (0 found)"
+        "[04:58:57] SUCCESS: Machine Learning (3 found)",
+        "[04:58:59] SUCCESS: Front-End / React (3 found)",
+        "[04:59:02] SUCCESS: Writing / Creative (3 found)",
+        "[04:59:05] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "QA Lead, AI Quality Engineering",
-                    "link": "https://remoteok.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629"
+                    "position": "Country Manager, Brazil",
+                    "link": "https://remoteok.com/remote-jobs/remote-country-manager-brazil-clickhouse-1138645"
                 },
                 {
-                    "position": "Director, Strategy & Operations",
-                    "link": "https://remoteok.com/remote-jobs/remote-director-strategy-operations-urrly-1138628"
+                    "position": "Regional Vice President, Spanish-Speaking Latin America",
+                    "link": "https://remoteok.com/remote-jobs/remote-regional-vice-president-spanish-speaking-latin-america-clickhouse-1138644"
                 }
             ]
         },
