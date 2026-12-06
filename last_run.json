@@ -1,12 +1,12 @@
 {
-    "last_update": "December 06, 2026 | 02:59 PM",
+    "last_update": "December 06, 2026 | 10:15 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[14:59:04] SUCCESS: Machine Learning (3 found)",
-        "[14:59:07] SUCCESS: Front-End / React (3 found)",
-        "[14:59:09] SUCCESS: Writing / Creative (3 found)",
-        "[14:59:12] SUCCESS: Virtual Assistant (0 found)"
+        "[22:15:34] SUCCESS: Machine Learning (3 found)",
+        "[22:15:36] SUCCESS: Front-End / React (3 found)",
+        "[22:15:38] SUCCESS: Writing / Creative (3 found)",
+        "[22:15:42] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Data Scientist, Equity Research",
-                    "link": "https://remoteok.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676"
+                    "position": "Senior Security Engineer AI and Cloud",
+                    "link": "https://remoteok.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681"
                 },
                 {
-                    "position": "Staff DevOps Engineer",
-                    "link": "https://remoteok.com/remote-jobs/remote-staff-devops-engineer-prophetx-1138675"
+                    "position": "Software Engineer",
+                    "link": "https://remoteok.com/remote-jobs/remote-software-engineer-bhg-financial-1138680"
                 }
             ]
         },
@@ -30,16 +30,16 @@
             "query": "Front-End / React",
             "jobs": [
                 {
+                    "position": "Software Engineer",
+                    "link": "https://remoteok.com/remote-jobs/remote-software-engineer-bhg-financial-1138680"
+                },
+                {
                     "position": "Senior Software Developer",
                     "link": "https://remoteok.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202"
                 },
                 {
                     "position": "Senior Agentic AI Engineer NDA",
                     "link": "https://remoteok.com/remote-jobs/remote-senior-agentic-ai-engineer-nda-gt-1137710"
-                },
-                {
-                    "position": "UI Developer",
-                    "link": "https://remoteok.com/remote-jobs/remote-ui-developer-rainfocus-1137704"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
-                    "position": "Senior Developer Relations Engineer",
-                    "link": "https://jobspresso.co/job/senior-developer-relations-engineer-qdrant/"
+                    "position": "AtomEngine Enablement Content Creator",
+                    "link": "https://jobspresso.co/job/atomengine-enablement-content-creator-onebrief/"
                 },
                 {
-                    "position": "Specialist III, Knowledge Base",
-                    "link": "https://jobspresso.co/job/specialist-iii-knowledge-base-grow-therapy-2/"
+                    "position": "Medical Content Specialist",
+                    "link": "https://jobspresso.co/job/medical-content-specialist-everlywell/"
                 },
                 {
-                    "position": "Vice President, Storytelling & Communications",
-                    "link": "https://jobspresso.co/job/vice-president-storytelling-and-communications-6sense/"
+                    "position": "Sr. Copywriter",
+                    "link": "https://jobspresso.co/job/sr-copywriter-acorns/"
                 }
             ]
         },
