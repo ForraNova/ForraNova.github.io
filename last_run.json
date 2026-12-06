@@ -1,12 +1,12 @@
 {
-    "last_update": "December 06, 2026 | 04:59 AM",
+    "last_update": "December 06, 2026 | 02:59 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[04:58:57] SUCCESS: Machine Learning (3 found)",
-        "[04:58:59] SUCCESS: Front-End / React (3 found)",
-        "[04:59:02] SUCCESS: Writing / Creative (3 found)",
-        "[04:59:05] SUCCESS: Virtual Assistant (0 found)"
+        "[14:59:04] SUCCESS: Machine Learning (3 found)",
+        "[14:59:07] SUCCESS: Front-End / React (3 found)",
+        "[14:59:09] SUCCESS: Writing / Creative (3 found)",
+        "[14:59:12] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Country Manager, Brazil",
-                    "link": "https://remoteok.com/remote-jobs/remote-country-manager-brazil-clickhouse-1138645"
+                    "position": "Data Scientist, Equity Research",
+                    "link": "https://remoteok.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676"
                 },
                 {
-                    "position": "Regional Vice President, Spanish-Speaking Latin America",
-                    "link": "https://remoteok.com/remote-jobs/remote-regional-vice-president-spanish-speaking-latin-america-clickhouse-1138644"
+                    "position": "Staff DevOps Engineer",
+                    "link": "https://remoteok.com/remote-jobs/remote-staff-devops-engineer-prophetx-1138675"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
-                    "position": "HackerRank Creator Program",
-                    "link": "https://jobspresso.co/job/hackerrank-creator-program-hackerrank/"
+                    "position": "Senior Developer Relations Engineer",
+                    "link": "https://jobspresso.co/job/senior-developer-relations-engineer-qdrant/"
                 },
                 {
-                    "position": "Korean to Indonesian Lyrics Evaluator/Annotator",
-                    "link": "https://jobspresso.co/job/korean-to-indonesian-lyrics-evaluator-annotator-welo-global/"
+                    "position": "Specialist III, Knowledge Base",
+                    "link": "https://jobspresso.co/job/specialist-iii-knowledge-base-grow-therapy-2/"
                 },
                 {
-                    "position": "Developer Advocate",
-                    "link": "https://jobspresso.co/job/developer-advocate-metabase/"
+                    "position": "Vice President, Storytelling & Communications",
+                    "link": "https://jobspresso.co/job/vice-president-storytelling-and-communications-6sense/"
                 }
             ]
         },
