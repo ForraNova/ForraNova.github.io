@@ -1,12 +1,12 @@
 {
-    "last_update": "December 07, 2026 | 05:20 AM",
+    "last_update": "December 07, 2026 | 06:00 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[05:19:49] SUCCESS: Machine Learning (3 found)",
-        "[05:19:52] SUCCESS: Front-End / React (3 found)",
-        "[05:19:54] SUCCESS: Writing / Creative (3 found)",
-        "[05:19:58] SUCCESS: Virtual Assistant (0 found)"
+        "[18:00:26] SUCCESS: Machine Learning (3 found)",
+        "[18:00:29] SUCCESS: Front-End / React (3 found)",
+        "[18:00:31] SUCCESS: Writing / Creative (3 found)",
+        "[18:00:35] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "CORE Auditor (ISO9001, 14001, 45001)",
-                    "link": "https://remoteok.com/remote-jobs/remote-core-auditor-iso9001-14001-45001-sgs-1138697"
+                    "position": "Customer Success Manager, Strategic Accounts",
+                    "link": "https://remoteok.com/remote-jobs/remote-customer-success-manager-strategic-accounts-ecp-1138724"
                 },
                 {
-                    "position": "Assistant Project Manager - Aviation Construction",
-                    "link": "https://remoteok.com/remote-jobs/remote-assistant-project-manager-aviation-construction-turner-townsend-1138696"
+                    "position": "Ellucian Banner Managed Services - Project Manager",
+                    "link": "https://remoteok.com/remote-jobs/remote-ellucian-banner-managed-services-project-manager-kastech-software-solutions-group-1138723"
                 }
             ]
         },
