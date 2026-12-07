@@ -1,12 +1,12 @@
 {
-    "last_update": "December 06, 2026 | 10:15 PM",
+    "last_update": "December 07, 2026 | 05:20 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[22:15:34] SUCCESS: Machine Learning (3 found)",
-        "[22:15:36] SUCCESS: Front-End / React (3 found)",
-        "[22:15:38] SUCCESS: Writing / Creative (3 found)",
-        "[22:15:42] SUCCESS: Virtual Assistant (0 found)"
+        "[05:19:49] SUCCESS: Machine Learning (3 found)",
+        "[05:19:52] SUCCESS: Front-End / React (3 found)",
+        "[05:19:54] SUCCESS: Writing / Creative (3 found)",
+        "[05:19:58] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Senior Security Engineer AI and Cloud",
-                    "link": "https://remoteok.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681"
+                    "position": "CORE Auditor (ISO9001, 14001, 45001)",
+                    "link": "https://remoteok.com/remote-jobs/remote-core-auditor-iso9001-14001-45001-sgs-1138697"
                 },
                 {
-                    "position": "Software Engineer",
-                    "link": "https://remoteok.com/remote-jobs/remote-software-engineer-bhg-financial-1138680"
+                    "position": "Assistant Project Manager - Aviation Construction",
+                    "link": "https://remoteok.com/remote-jobs/remote-assistant-project-manager-aviation-construction-turner-townsend-1138696"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Documentation Engineer",
+                    "link": "https://jobspresso.co/job/documentation-engineer-astronomer/"
+                },
+                {
                     "position": "AtomEngine Enablement Content Creator",
                     "link": "https://jobspresso.co/job/atomengine-enablement-content-creator-onebrief/"
                 },
                 {
                     "position": "Medical Content Specialist",
                     "link": "https://jobspresso.co/job/medical-content-specialist-everlywell/"
-                },
-                {
-                    "position": "Sr. Copywriter",
-                    "link": "https://jobspresso.co/job/sr-copywriter-acorns/"
                 }
             ]
         },
