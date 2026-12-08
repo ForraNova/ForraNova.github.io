@@ -1,12 +1,12 @@
 {
-    "last_update": "December 07, 2026 | 06:00 PM",
+    "last_update": "December 08, 2026 | 06:00 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[18:00:26] SUCCESS: Machine Learning (3 found)",
-        "[18:00:29] SUCCESS: Front-End / React (3 found)",
-        "[18:00:31] SUCCESS: Writing / Creative (3 found)",
-        "[18:00:35] SUCCESS: Virtual Assistant (0 found)"
+        "[05:59:48] SUCCESS: Machine Learning (3 found)",
+        "[05:59:51] SUCCESS: Front-End / React (3 found)",
+        "[05:59:54] SUCCESS: Writing / Creative (3 found)",
+        "[05:59:57] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Customer Success Manager, Strategic Accounts",
-                    "link": "https://remoteok.com/remote-jobs/remote-customer-success-manager-strategic-accounts-ecp-1138724"
+                    "position": "Director, Payer Product Strategy & Integration",
+                    "link": "https://remoteok.com/remote-jobs/remote-director-payer-product-strategy-integration-experian-1138750"
                 },
                 {
-                    "position": "Ellucian Banner Managed Services - Project Manager",
-                    "link": "https://remoteok.com/remote-jobs/remote-ellucian-banner-managed-services-project-manager-kastech-software-solutions-group-1138723"
+                    "position": "Engineering Manager \u2013 Backend",
+                    "link": "https://remoteok.com/remote-jobs/remote-engineering-manager-backend-jitterbit-1138748"
                 }
             ]
         },
