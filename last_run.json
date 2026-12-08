@@ -1,12 +1,12 @@
 {
-    "last_update": "December 08, 2026 | 06:00 AM",
+    "last_update": "December 08, 2026 | 05:34 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[05:59:48] SUCCESS: Machine Learning (3 found)",
-        "[05:59:51] SUCCESS: Front-End / React (3 found)",
-        "[05:59:54] SUCCESS: Writing / Creative (3 found)",
-        "[05:59:57] SUCCESS: Virtual Assistant (0 found)"
+        "[17:34:02] SUCCESS: Machine Learning (3 found)",
+        "[17:34:06] SUCCESS: Front-End / React (3 found)",
+        "[17:34:08] SUCCESS: Writing / Creative (3 found)",
+        "[17:34:11] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Director, Payer Product Strategy & Integration",
-                    "link": "https://remoteok.com/remote-jobs/remote-director-payer-product-strategy-integration-experian-1138750"
+                    "position": "Entry Level Market Specialist ( Full Training Provide",
+                    "link": "https://remoteok.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770"
                 },
                 {
-                    "position": "Engineering Manager \u2013 Backend",
-                    "link": "https://remoteok.com/remote-jobs/remote-engineering-manager-backend-jitterbit-1138748"
+                    "position": "Production Manager (English Speaking)",
+                    "link": "https://remoteok.com/remote-jobs/remote-production-manager-english-speaking-elevenlabs-1138777"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Sr. Copywriter \u2013 Kraken Pro",
+                    "link": "https://jobspresso.co/job/sr-copywriter-kraken-pro-kraken/"
+                },
+                {
                     "position": "Documentation Engineer",
                     "link": "https://jobspresso.co/job/documentation-engineer-astronomer/"
                 },
                 {
                     "position": "AtomEngine Enablement Content Creator",
                     "link": "https://jobspresso.co/job/atomengine-enablement-content-creator-onebrief/"
-                },
-                {
-                    "position": "Medical Content Specialist",
-                    "link": "https://jobspresso.co/job/medical-content-specialist-everlywell/"
                 }
             ]
         },
