@@ -1,12 +1,12 @@
 {
-    "last_update": "December 09, 2026 | 03:09 AM",
+    "last_update": "December 09, 2026 | 07:49 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[03:08:54] SUCCESS: Machine Learning (3 found)",
-        "[03:08:57] SUCCESS: Front-End / React (3 found)",
-        "[03:08:59] SUCCESS: Writing / Creative (3 found)",
-        "[03:09:02] SUCCESS: Virtual Assistant (0 found)"
+        "[19:49:23] SUCCESS: Machine Learning (3 found)",
+        "[19:49:26] SUCCESS: Front-End / React (3 found)",
+        "[19:49:29] SUCCESS: Writing / Creative (3 found)",
+        "[19:49:31] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -21,8 +21,8 @@
                     "link": "https://remoteok.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770"
                 },
                 {
-                    "position": "System Engineering Manager, Strategics - FSI - UK",
-                    "link": "https://remoteok.com/remote-jobs/remote-system-engineering-manager-strategics-fsi-uk-everpure-1138797"
+                    "position": "Senior Platform Engineer, Postgres Branching",
+                    "link": "https://remoteok.com/remote-jobs/remote-senior-platform-engineer-postgres-branching-clickhouse-1138822"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Knowledge Engineer, Customer Education",
+                    "link": "https://jobspresso.co/job/knowledge-engineer-customer-education-vanta/"
+                },
+                {
                     "position": "Sr. Copywriter \u2013 Kraken Pro",
                     "link": "https://jobspresso.co/job/sr-copywriter-kraken-pro-kraken/"
                 },
                 {
                     "position": "Documentation Engineer",
                     "link": "https://jobspresso.co/job/documentation-engineer-astronomer/"
-                },
-                {
-                    "position": "AtomEngine Enablement Content Creator",
-                    "link": "https://jobspresso.co/job/atomengine-enablement-content-creator-onebrief/"
                 }
             ]
         },
