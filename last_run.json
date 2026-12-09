@@ -1,12 +1,12 @@
 {
-    "last_update": "December 08, 2026 | 05:34 PM",
+    "last_update": "December 09, 2026 | 03:09 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[17:34:02] SUCCESS: Machine Learning (3 found)",
-        "[17:34:06] SUCCESS: Front-End / React (3 found)",
-        "[17:34:08] SUCCESS: Writing / Creative (3 found)",
-        "[17:34:11] SUCCESS: Virtual Assistant (0 found)"
+        "[03:08:54] SUCCESS: Machine Learning (3 found)",
+        "[03:08:57] SUCCESS: Front-End / React (3 found)",
+        "[03:08:59] SUCCESS: Writing / Creative (3 found)",
+        "[03:09:02] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -21,8 +21,8 @@
                     "link": "https://remoteok.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770"
                 },
                 {
-                    "position": "Production Manager (English Speaking)",
-                    "link": "https://remoteok.com/remote-jobs/remote-production-manager-english-speaking-elevenlabs-1138777"
+                    "position": "System Engineering Manager, Strategics - FSI - UK",
+                    "link": "https://remoteok.com/remote-jobs/remote-system-engineering-manager-strategics-fsi-uk-everpure-1138797"
                 }
             ]
         },
