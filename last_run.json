@@ -1,12 +1,12 @@
 {
-    "last_update": "December 09, 2026 | 07:49 PM",
+    "last_update": "December 10, 2026 | 09:12 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[19:49:23] SUCCESS: Machine Learning (3 found)",
-        "[19:49:26] SUCCESS: Front-End / React (3 found)",
-        "[19:49:29] SUCCESS: Writing / Creative (3 found)",
-        "[19:49:31] SUCCESS: Virtual Assistant (0 found)"
+        "[09:12:40] SUCCESS: Machine Learning (3 found)",
+        "[09:12:42] SUCCESS: Front-End / React (3 found)",
+        "[09:12:45] SUCCESS: Writing / Creative (3 found)",
+        "[09:12:48] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -21,8 +21,8 @@
                     "link": "https://remoteok.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770"
                 },
                 {
-                    "position": "Senior Platform Engineer, Postgres Branching",
-                    "link": "https://remoteok.com/remote-jobs/remote-senior-platform-engineer-postgres-branching-clickhouse-1138822"
+                    "position": "Business Operations & Admin Coordinator",
+                    "link": "https://remoteok.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Reporter, Axios Lansing",
+                    "link": "https://jobspresso.co/job/reporter-axios-lansing-axios/"
+                },
+                {
+                    "position": "Reporter, Axios Montgomery",
+                    "link": "https://jobspresso.co/job/reporter-axios-montgomery-axios/"
+                },
+                {
                     "position": "Knowledge Engineer, Customer Education",
                     "link": "https://jobspresso.co/job/knowledge-engineer-customer-education-vanta/"
-                },
-                {
-                    "position": "Sr. Copywriter \u2013 Kraken Pro",
-                    "link": "https://jobspresso.co/job/sr-copywriter-kraken-pro-kraken/"
-                },
-                {
-                    "position": "Documentation Engineer",
-                    "link": "https://jobspresso.co/job/documentation-engineer-astronomer/"
                 }
             ]
         },
