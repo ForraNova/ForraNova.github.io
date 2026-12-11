@@ -1,12 +1,12 @@
 {
-    "last_update": "December 10, 2026 | 09:12 AM",
+    "last_update": "December 11, 2026 | 05:05 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[09:12:40] SUCCESS: Machine Learning (3 found)",
-        "[09:12:42] SUCCESS: Front-End / React (3 found)",
-        "[09:12:45] SUCCESS: Writing / Creative (3 found)",
-        "[09:12:48] SUCCESS: Virtual Assistant (0 found)"
+        "[05:05:15] SUCCESS: Machine Learning (3 found)",
+        "[05:05:18] SUCCESS: Front-End / React (3 found)",
+        "[05:05:21] SUCCESS: Writing / Creative (3 found)",
+        "[05:05:24] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -21,8 +21,8 @@
                     "link": "https://remoteok.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770"
                 },
                 {
-                    "position": "Business Operations & Admin Coordinator",
-                    "link": "https://remoteok.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848"
+                    "position": "Head of Mission Programs",
+                    "link": "https://remoteok.com/remote-jobs/remote-head-of-mission-programs-trm-labs-1138868"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
-                    "position": "Reporter, Axios Lansing",
-                    "link": "https://jobspresso.co/job/reporter-axios-lansing-axios/"
+                    "position": "Senior User Experience Copywriter",
+                    "link": "https://jobspresso.co/job/senior-user-experience-copywriter-thrive-market/"
                 },
                 {
-                    "position": "Reporter, Axios Montgomery",
-                    "link": "https://jobspresso.co/job/reporter-axios-montgomery-axios/"
+                    "position": "Staff Editor, Daily Desk",
+                    "link": "https://jobspresso.co/job/staff-editor-daily-desk-the-athletic/"
                 },
                 {
-                    "position": "Knowledge Engineer, Customer Education",
-                    "link": "https://jobspresso.co/job/knowledge-engineer-customer-education-vanta/"
+                    "position": "Senior Manager, Internal Communications",
+                    "link": "https://jobspresso.co/job/senior-manager-internal-communications-hims-and-hers/"
                 }
             ]
         },
