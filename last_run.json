@@ -1,12 +1,12 @@
 {
-    "last_update": "December 13, 2026 | 05:50 AM",
+    "last_update": "December 13, 2026 | 08:42 PM",
     "status": "Online",
-    "total_found": 6,
+    "total_found": 9,
     "logs": [
-        "[05:50:35] SUCCESS: Machine Learning (3 found)",
-        "[05:50:38] SUCCESS: Front-End / React (3 found)",
-        "[05:50:40] SUCCESS: Writing / Creative (0 found)",
-        "[05:50:42] SUCCESS: Virtual Assistant (0 found)"
+        "[20:42:28] SUCCESS: Machine Learning (3 found)",
+        "[20:42:31] SUCCESS: Front-End / React (3 found)",
+        "[20:42:33] SUCCESS: Writing / Creative (3 found)",
+        "[20:42:36] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -21,8 +21,8 @@
                     "link": "https://remoteok.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770"
                 },
                 {
-                    "position": "Staff Backend Engineer, Unified Search and Query API",
-                    "link": "https://remoteok.com/remote-jobs/remote-staff-backend-engineer-unified-search-and-query-api-gitlab-1138907"
+                    "position": "Regional Sales Director - Commercial, New York",
+                    "link": "https://remoteok.com/remote-jobs/remote-regional-sales-director-commercial-new-york-clickhouse-1138908"
                 }
             ]
         },
@@ -45,7 +45,20 @@
         },
         {
             "query": "Writing / Creative",
-            "jobs": []
+            "jobs": [
+                {
+                    "position": "Recipe Reviewer",
+                    "link": "https://jobspresso.co/job/recipe-reviewer-hungryroot/"
+                },
+                {
+                    "position": "Director, Editorial Content and Strategy",
+                    "link": "https://jobspresso.co/job/director-editorial-content-and-strategy-astronomer/"
+                },
+                {
+                    "position": "Senior Content Designer",
+                    "link": "https://jobspresso.co/job/senior-content-designer-virta-health/"
+                }
+            ]
         },
         {
             "query": "Virtual Assistant",
