@@ -1,12 +1,12 @@
 {
-    "last_update": "December 12, 2026 | 01:05 PM",
+    "last_update": "December 13, 2026 | 05:50 AM",
     "status": "Online",
-    "total_found": 9,
+    "total_found": 6,
     "logs": [
-        "[13:04:54] SUCCESS: Machine Learning (3 found)",
-        "[13:04:57] SUCCESS: Front-End / React (3 found)",
-        "[13:04:59] SUCCESS: Writing / Creative (3 found)",
-        "[13:05:02] SUCCESS: Virtual Assistant (0 found)"
+        "[05:50:35] SUCCESS: Machine Learning (3 found)",
+        "[05:50:38] SUCCESS: Front-End / React (3 found)",
+        "[05:50:40] SUCCESS: Writing / Creative (0 found)",
+        "[05:50:42] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -21,8 +21,8 @@
                     "link": "https://remoteok.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770"
                 },
                 {
-                    "position": "Technical Account Manager - Trackman Range",
-                    "link": "https://remoteok.com/remote-jobs/remote-technical-account-manager-trackman-range-trackman-a-s-1138901"
+                    "position": "Staff Backend Engineer, Unified Search and Query API",
+                    "link": "https://remoteok.com/remote-jobs/remote-staff-backend-engineer-unified-search-and-query-api-gitlab-1138907"
                 }
             ]
         },
@@ -45,20 +45,7 @@
         },
         {
             "query": "Writing / Creative",
-            "jobs": [
-                {
-                    "position": "Head of Content & Communities",
-                    "link": "https://jobspresso.co/job/head-of-content-and-communities-jeeves/"
-                },
-                {
-                    "position": "Director, Editorial",
-                    "link": "https://jobspresso.co/job/director-editorial-engine/"
-                },
-                {
-                    "position": "Senior User Experience Copywriter",
-                    "link": "https://jobspresso.co/job/senior-user-experience-copywriter-thrive-market/"
-                }
-            ]
+            "jobs": []
         },
         {
             "query": "Virtual Assistant",
