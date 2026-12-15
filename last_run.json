@@ -1,12 +1,12 @@
 {
-    "last_update": "December 14, 2026 | 09:21 AM",
+    "last_update": "December 15, 2026 | 09:14 AM",
     "status": "Online",
-    "total_found": 6,
+    "total_found": 9,
     "logs": [
-        "[09:21:21] SUCCESS: Machine Learning (3 found)",
-        "[09:21:23] SUCCESS: Front-End / React (3 found)",
-        "[09:21:26] SUCCESS: Writing / Creative (0 found)",
-        "[09:21:28] SUCCESS: Virtual Assistant (0 found)"
+        "[09:14:36] SUCCESS: Machine Learning (3 found)",
+        "[09:14:39] SUCCESS: Front-End / React (3 found)",
+        "[09:14:42] SUCCESS: Writing / Creative (3 found)",
+        "[09:14:45] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -21,8 +21,8 @@
                     "link": "https://remoteok.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770"
                 },
                 {
-                    "position": "Field Application Engineer, AI Factory",
-                    "link": "https://remoteok.com/remote-jobs/remote-field-application-engineer-ai-factory-nvidia-1138919"
+                    "position": "Senior Applied Research Scientist \u2013 Computational Geometry and Meshing",
+                    "link": "https://remoteok.com/remote-jobs/remote-senior-applied-research-scientist-computational-geometry-and-meshing-nvidia-1138992"
                 }
             ]
         },
@@ -45,7 +45,20 @@
         },
         {
             "query": "Writing / Creative",
-            "jobs": []
+            "jobs": [
+                {
+                    "position": "Resolutions Associate II",
+                    "link": "https://jobspresso.co/job/resolutions-associate-ii-affirm/"
+                },
+                {
+                    "position": "Technical Writer",
+                    "link": "https://jobspresso.co/job/technical-writer-branch/"
+                },
+                {
+                    "position": "Technical Writer",
+                    "link": "https://jobspresso.co/job/technical-writer-tailscale/"
+                }
+            ]
         },
         {
             "query": "Virtual Assistant",
