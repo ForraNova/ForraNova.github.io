@@ -1,12 +1,12 @@
 {
-    "last_update": "December 16, 2026 | 05:29 AM",
+    "last_update": "December 16, 2026 | 04:35 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[05:29:23] SUCCESS: Machine Learning (3 found)",
-        "[05:29:26] SUCCESS: Front-End / React (3 found)",
-        "[05:29:28] SUCCESS: Writing / Creative (3 found)",
-        "[05:29:31] SUCCESS: Virtual Assistant (0 found)"
+        "[16:35:44] SUCCESS: Machine Learning (3 found)",
+        "[16:35:48] SUCCESS: Front-End / React (3 found)",
+        "[16:35:50] SUCCESS: Writing / Creative (3 found)",
+        "[16:35:53] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Sr. Director, Sales - Retail Analytics",
-                    "link": "https://remoteok.com/remote-jobs/remote-sr-director-sales-retail-analytics-nielseniq-1139033"
+                    "position": "Professional Services Manager - Higher Education",
+                    "link": "https://remoteok.com/remote-jobs/remote-professional-services-manager-higher-education-cdw-1139065"
                 },
                 {
-                    "position": "GIS Telecom Specialist, Remote (US)",
-                    "link": "https://remoteok.com/remote-jobs/remote-gis-telecom-specialist-remote-us-aecom-1139032"
+                    "position": "Staff Software Engineer",
+                    "link": "https://remoteok.com/remote-jobs/remote-staff-software-engineer-workiva-1139064"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Senior Developer Advocate",
+                    "link": "https://jobspresso.co/job/senior-developer-advocate-1password/"
+                },
+                {
+                    "position": "Editor, Axios Local",
+                    "link": "https://jobspresso.co/job/editor-axios-local-axios/"
+                },
+                {
                     "position": "Associate Creative Director, Copywriter",
                     "link": "https://jobspresso.co/job/associate-creative-director-copywriter-coinbase/"
-                },
-                {
-                    "position": "Developer Relations Lead",
-                    "link": "https://jobspresso.co/job/developer-relations-lead-clear-street/"
-                },
-                {
-                    "position": "Communications",
-                    "link": "https://jobspresso.co/job/communications-linear/"
                 }
             ]
         },
