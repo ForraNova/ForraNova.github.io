@@ -1,12 +1,12 @@
 {
-    "last_update": "December 15, 2026 | 09:14 AM",
+    "last_update": "December 16, 2026 | 05:29 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[09:14:36] SUCCESS: Machine Learning (3 found)",
-        "[09:14:39] SUCCESS: Front-End / React (3 found)",
-        "[09:14:42] SUCCESS: Writing / Creative (3 found)",
-        "[09:14:45] SUCCESS: Virtual Assistant (0 found)"
+        "[05:29:23] SUCCESS: Machine Learning (3 found)",
+        "[05:29:26] SUCCESS: Front-End / React (3 found)",
+        "[05:29:28] SUCCESS: Writing / Creative (3 found)",
+        "[05:29:31] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Entry Level Market Specialist ( Full Training Provide",
-                    "link": "https://remoteok.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770"
+                    "position": "Sr. Director, Sales - Retail Analytics",
+                    "link": "https://remoteok.com/remote-jobs/remote-sr-director-sales-retail-analytics-nielseniq-1139033"
                 },
                 {
-                    "position": "Senior Applied Research Scientist \u2013 Computational Geometry and Meshing",
-                    "link": "https://remoteok.com/remote-jobs/remote-senior-applied-research-scientist-computational-geometry-and-meshing-nvidia-1138992"
+                    "position": "GIS Telecom Specialist, Remote (US)",
+                    "link": "https://remoteok.com/remote-jobs/remote-gis-telecom-specialist-remote-us-aecom-1139032"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
-                    "position": "Resolutions Associate II",
-                    "link": "https://jobspresso.co/job/resolutions-associate-ii-affirm/"
+                    "position": "Associate Creative Director, Copywriter",
+                    "link": "https://jobspresso.co/job/associate-creative-director-copywriter-coinbase/"
                 },
                 {
-                    "position": "Technical Writer",
-                    "link": "https://jobspresso.co/job/technical-writer-branch/"
+                    "position": "Developer Relations Lead",
+                    "link": "https://jobspresso.co/job/developer-relations-lead-clear-street/"
                 },
                 {
-                    "position": "Technical Writer",
-                    "link": "https://jobspresso.co/job/technical-writer-tailscale/"
+                    "position": "Communications",
+                    "link": "https://jobspresso.co/job/communications-linear/"
                 }
             ]
         },
