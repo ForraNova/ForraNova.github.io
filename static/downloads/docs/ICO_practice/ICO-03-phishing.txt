@@ -1,0 +1,28 @@
+SPOT THE SCAM
+Read each message. Write SAFE or SCAM and list the warning signs. The answer key is at the bottom. Try first.
+
+MESSAGE 1 (SMS)
+"FIRST-BNK ALERT: Your account will be BLOCKED in 1 hour. Send the 6-digit code we just sent you to 0803 000 0000 to keep it open."
+
+MESSAGE 2 (email)
+From: support@paypa1-secure.net   Subject: Account limited
+"Dear customer, we noticed strange activity. Click http://paypa1-secure.net/login and confirm your password within 24 hours or your account will be closed."
+
+MESSAGE 3 (email)
+From: registrar@yourschool.example   Subject: Timetable for next term
+"Hello Ada, the new timetable is attached as a PDF. Please check your class times and reply if anything is missing. Regards, Registrar's Office"
+(You were expecting this email from your school.)
+
+MESSAGE 4 (WhatsApp)
+"Congratulations! You won N500,000 in the Mega Draw. To receive your prize, pay a N5,000 processing fee to this account today."
+
+MESSAGE 5 (email)
+From: no-reply@yourbank.example   Subject: Your monthly statement is ready
+"Your statement for November is ready. Sign in to the bank app or website you normally use to view it. We will never ask for your PIN or password by email."
+
+ANSWER KEY (do not read before you try)
+1 SCAM: panic and a deadline, asks for a one-time code. A bank never asks for it.
+2 SCAM: the sender and link use paypa1 (number one, not the letter l), asks for a password, deadline, generic greeting.
+3 SAFE: expected, from the known school address, no request for passwords or money. Still check the sender address.
+4 SCAM: a prize you never entered for, and you must pay first.
+5 SAFE: tells you to use the app or site you normally use, no link asking for secrets, and says it will never ask for your PIN. When unsure, open the bank site yourself.
