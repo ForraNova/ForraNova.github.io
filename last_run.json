@@ -1,12 +1,12 @@
 {
-    "last_update": "December 16, 2026 | 04:35 PM",
+    "last_update": "December 16, 2026 | 11:44 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[16:35:44] SUCCESS: Machine Learning (3 found)",
-        "[16:35:48] SUCCESS: Front-End / React (3 found)",
-        "[16:35:50] SUCCESS: Writing / Creative (3 found)",
-        "[16:35:53] SUCCESS: Virtual Assistant (0 found)"
+        "[23:44:28] SUCCESS: Machine Learning (3 found)",
+        "[23:44:31] SUCCESS: Front-End / React (3 found)",
+        "[23:44:33] SUCCESS: Writing / Creative (3 found)",
+        "[23:44:36] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Professional Services Manager - Higher Education",
-                    "link": "https://remoteok.com/remote-jobs/remote-professional-services-manager-higher-education-cdw-1139065"
+                    "position": "Expansion Account Executive",
+                    "link": "https://remoteok.com/remote-jobs/remote-expansion-account-executive-darktrace-1139063"
                 },
                 {
-                    "position": "Staff Software Engineer",
-                    "link": "https://remoteok.com/remote-jobs/remote-staff-software-engineer-workiva-1139064"
+                    "position": "Principal Technical Support Engineer",
+                    "link": "https://remoteok.com/remote-jobs/remote-principal-technical-support-engineer-red-hat-1139062"
                 }
             ]
         },
