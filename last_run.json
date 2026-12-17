@@ -1,12 +1,12 @@
 {
-    "last_update": "December 17, 2026 | 04:00 AM",
+    "last_update": "December 17, 2026 | 12:10 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[04:00:40] SUCCESS: Machine Learning (3 found)",
-        "[04:00:43] SUCCESS: Front-End / React (3 found)",
-        "[04:00:45] SUCCESS: Writing / Creative (3 found)",
-        "[04:00:49] SUCCESS: Virtual Assistant (0 found)"
+        "[12:10:31] SUCCESS: Machine Learning (3 found)",
+        "[12:10:34] SUCCESS: Front-End / React (3 found)",
+        "[12:10:36] SUCCESS: Writing / Creative (3 found)",
+        "[12:10:40] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Retail Sales Rep",
-                    "link": "https://remoteok.com/remote-jobs/remote-retail-sales-rep-fortune-brands-1139078"
+                    "position": "Strategic Accounts Manager 3",
+                    "link": "https://remoteok.com/remote-jobs/remote-strategic-accounts-manager-3-red-hat-1139102"
                 },
                 {
-                    "position": "Territory Sales Specialist - CNS - Columbus/Cincinnati",
-                    "link": "https://remoteok.com/remote-jobs/remote-territory-sales-specialist-cns-columbus-cincinnati-eversana-1139077"
+                    "position": "AI Business Architect -Global Performance Solutions",
+                    "link": "https://remoteok.com/remote-jobs/remote-ai-business-architect-global-performance-solutions-guidewire-1139100"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Spanish to Portuguese (Brazil) Lyrics Evaluator/Annotator",
+                    "link": "https://jobspresso.co/job/spanish-to-portuguese-brazil-lyrics-evaluator-annotator-welo-global/"
+                },
+                {
+                    "position": "Japanese to Chinese Lyrics Evaluator/Annotator",
+                    "link": "https://jobspresso.co/job/japanese-to-chinese-lyrics-evaluator-annotator-welo-global/"
+                },
+                {
                     "position": "Senior Developer Advocate",
                     "link": "https://jobspresso.co/job/senior-developer-advocate-1password/"
-                },
-                {
-                    "position": "Editor, Axios Local",
-                    "link": "https://jobspresso.co/job/editor-axios-local-axios/"
-                },
-                {
-                    "position": "Associate Creative Director, Copywriter",
-                    "link": "https://jobspresso.co/job/associate-creative-director-copywriter-coinbase/"
                 }
             ]
         },
