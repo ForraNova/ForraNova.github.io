@@ -1,12 +1,12 @@
 {
-    "last_update": "December 17, 2026 | 12:10 PM",
+    "last_update": "December 17, 2026 | 07:33 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[12:10:31] SUCCESS: Machine Learning (3 found)",
-        "[12:10:34] SUCCESS: Front-End / React (3 found)",
-        "[12:10:36] SUCCESS: Writing / Creative (3 found)",
-        "[12:10:40] SUCCESS: Virtual Assistant (0 found)"
+        "[19:33:22] SUCCESS: Machine Learning (3 found)",
+        "[19:33:25] SUCCESS: Front-End / React (3 found)",
+        "[19:33:27] SUCCESS: Writing / Creative (3 found)",
+        "[19:33:30] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Strategic Accounts Manager 3",
-                    "link": "https://remoteok.com/remote-jobs/remote-strategic-accounts-manager-3-red-hat-1139102"
+                    "position": "Head of Marketing & Communications",
+                    "link": "https://remoteok.com/remote-jobs/remote-head-of-marketing-communications-garden3d-1139114"
                 },
                 {
-                    "position": "AI Business Architect -Global Performance Solutions",
-                    "link": "https://remoteok.com/remote-jobs/remote-ai-business-architect-global-performance-solutions-guidewire-1139100"
+                    "position": "Senior Product Manager - AI Services",
+                    "link": "https://remoteok.com/remote-jobs/remote-senior-product-manager-ai-services-cdw-1139108"
                 }
             ]
         },
