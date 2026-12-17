@@ -1,12 +1,12 @@
 {
-    "last_update": "December 16, 2026 | 11:44 PM",
+    "last_update": "December 17, 2026 | 04:00 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[23:44:28] SUCCESS: Machine Learning (3 found)",
-        "[23:44:31] SUCCESS: Front-End / React (3 found)",
-        "[23:44:33] SUCCESS: Writing / Creative (3 found)",
-        "[23:44:36] SUCCESS: Virtual Assistant (0 found)"
+        "[04:00:40] SUCCESS: Machine Learning (3 found)",
+        "[04:00:43] SUCCESS: Front-End / React (3 found)",
+        "[04:00:45] SUCCESS: Writing / Creative (3 found)",
+        "[04:00:49] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Expansion Account Executive",
-                    "link": "https://remoteok.com/remote-jobs/remote-expansion-account-executive-darktrace-1139063"
+                    "position": "Retail Sales Rep",
+                    "link": "https://remoteok.com/remote-jobs/remote-retail-sales-rep-fortune-brands-1139078"
                 },
                 {
-                    "position": "Principal Technical Support Engineer",
-                    "link": "https://remoteok.com/remote-jobs/remote-principal-technical-support-engineer-red-hat-1139062"
+                    "position": "Territory Sales Specialist - CNS - Columbus/Cincinnati",
+                    "link": "https://remoteok.com/remote-jobs/remote-territory-sales-specialist-cns-columbus-cincinnati-eversana-1139077"
                 }
             ]
         },
