@@ -1,12 +1,12 @@
 {
-    "last_update": "December 18, 2026 | 12:06 AM",
+    "last_update": "December 18, 2026 | 09:04 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[00:06:32] SUCCESS: Machine Learning (3 found)",
-        "[00:06:35] SUCCESS: Front-End / React (3 found)",
-        "[00:06:37] SUCCESS: Writing / Creative (3 found)",
-        "[00:06:41] SUCCESS: Virtual Assistant (0 found)"
+        "[09:04:27] SUCCESS: Machine Learning (3 found)",
+        "[09:04:30] SUCCESS: Front-End / React (3 found)",
+        "[09:04:32] SUCCESS: Writing / Creative (3 found)",
+        "[09:04:35] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Chief Technologist Federal Civilian and IC",
-                    "link": "https://remoteok.com/remote-jobs/remote-chief-technologist-federal-civilian-and-ic-appgate-cybersecurity-inc-1139118"
+                    "position": "Associate Sales Specialist - MLF Growth Team",
+                    "link": "https://remoteok.com/remote-jobs/remote-associate-sales-specialist-mlf-growth-team-thomson-reuters-1139220"
                 },
                 {
-                    "position": "Firearms and Ammunition Specialist",
-                    "link": "https://remoteok.com/remote-jobs/remote-firearms-and-ammunition-specialist-prointegrate-1139117"
+                    "position": "Strategic Client Manager, GLLF",
+                    "link": "https://remoteok.com/remote-jobs/remote-strategic-client-manager-gllf-thomson-reuters-1139219"
                 }
             ]
         },
@@ -30,16 +30,16 @@
             "query": "Front-End / React",
             "jobs": [
                 {
+                    "position": "Senior Engineering Manager",
+                    "link": "https://remoteok.com/remote-jobs/remote-senior-engineering-manager-nectar-1139217"
+                },
+                {
                     "position": "Software Engineer",
                     "link": "https://remoteok.com/remote-jobs/remote-software-engineer-bhg-financial-1138680"
                 },
                 {
                     "position": "Senior Software Developer",
                     "link": "https://remoteok.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202"
-                },
-                {
-                    "position": "Senior Agentic AI Engineer NDA",
-                    "link": "https://remoteok.com/remote-jobs/remote-senior-agentic-ai-engineer-nda-gt-1137710"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Senior eLearning Developer",
+                    "link": "https://jobspresso.co/job/senior-elearning-developer-delinea/"
+                },
+                {
+                    "position": "Technical Writer",
+                    "link": "https://jobspresso.co/job/technical-writer-tailscale-3/"
+                },
+                {
                     "position": "Spanish to Portuguese (Brazil) Lyrics Evaluator/Annotator",
                     "link": "https://jobspresso.co/job/spanish-to-portuguese-brazil-lyrics-evaluator-annotator-welo-global/"
-                },
-                {
-                    "position": "Japanese to Chinese Lyrics Evaluator/Annotator",
-                    "link": "https://jobspresso.co/job/japanese-to-chinese-lyrics-evaluator-annotator-welo-global/"
-                },
-                {
-                    "position": "Senior Developer Advocate",
-                    "link": "https://jobspresso.co/job/senior-developer-advocate-1password/"
                 }
             ]
         },
