@@ -1,12 +1,12 @@
 {
-    "last_update": "December 18, 2026 | 09:04 AM",
+    "last_update": "December 18, 2026 | 03:44 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[09:04:27] SUCCESS: Machine Learning (3 found)",
-        "[09:04:30] SUCCESS: Front-End / React (3 found)",
-        "[09:04:32] SUCCESS: Writing / Creative (3 found)",
-        "[09:04:35] SUCCESS: Virtual Assistant (0 found)"
+        "[15:44:15] SUCCESS: Machine Learning (3 found)",
+        "[15:44:18] SUCCESS: Front-End / React (3 found)",
+        "[15:44:20] SUCCESS: Writing / Creative (3 found)",
+        "[15:44:23] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Associate Sales Specialist - MLF Growth Team",
-                    "link": "https://remoteok.com/remote-jobs/remote-associate-sales-specialist-mlf-growth-team-thomson-reuters-1139220"
+                    "position": "Enterprise Account Executive-Wisconsin",
+                    "link": "https://remoteok.com/remote-jobs/remote-enterprise-account-executive-wisconsin-sailpoint-1139242"
                 },
                 {
-                    "position": "Strategic Client Manager, GLLF",
-                    "link": "https://remoteok.com/remote-jobs/remote-strategic-client-manager-gllf-thomson-reuters-1139219"
+                    "position": "Enterprise Account Executive",
+                    "link": "https://remoteok.com/remote-jobs/remote-enterprise-account-executive-zoom-1139241"
                 }
             ]
         },
