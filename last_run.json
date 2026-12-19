@@ -1,12 +1,12 @@
 {
-    "last_update": "December 19, 2026 | 03:13 AM",
+    "last_update": "December 19, 2026 | 11:19 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[03:13:03] SUCCESS: Machine Learning (3 found)",
-        "[03:13:06] SUCCESS: Front-End / React (3 found)",
-        "[03:13:08] SUCCESS: Writing / Creative (3 found)",
-        "[03:13:12] SUCCESS: Virtual Assistant (0 found)"
+        "[11:19:16] SUCCESS: Machine Learning (3 found)",
+        "[11:19:18] SUCCESS: Front-End / React (3 found)",
+        "[11:19:21] SUCCESS: Writing / Creative (3 found)",
+        "[11:19:24] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Lifecycle Value Manager, Metca",
-                    "link": "https://remoteok.com/remote-jobs/remote-lifecycle-value-manager-metca-everpure-1139254"
+                    "position": "Clinical Operations Manager",
+                    "link": "https://remoteok.com/remote-jobs/remote-clinical-operations-manager-syneos-health-1139279"
                 },
                 {
-                    "position": "AMER: Senior Analyst Relations Manager",
-                    "link": "https://remoteok.com/remote-jobs/remote-amer-senior-analyst-relations-manager-algolia-1139253"
+                    "position": "Principal Security Engineer \u2013 Threat Detection & Response",
+                    "link": "https://remoteok.com/remote-jobs/remote-principal-security-engineer-threat-detection-response-cdw-1139278"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
-                    "position": "Senior eLearning Developer",
-                    "link": "https://jobspresso.co/job/senior-elearning-developer-delinea/"
+                    "position": "ELA Assessment Item Writer/Editor",
+                    "link": "https://jobspresso.co/job/ela-assessment-item-writer-editor-instructure/"
                 },
                 {
-                    "position": "Technical Writer",
-                    "link": "https://jobspresso.co/job/technical-writer-tailscale-3/"
+                    "position": "Social Studies Assessment Item Writer/Editor",
+                    "link": "https://jobspresso.co/job/social-studies-assessment-item-writer-editor-instructure/"
                 },
                 {
-                    "position": "Spanish to Portuguese (Brazil) Lyrics Evaluator/Annotator",
-                    "link": "https://jobspresso.co/job/spanish-to-portuguese-brazil-lyrics-evaluator-annotator-welo-global/"
+                    "position": "Sr. Copywriter, Paid Media",
+                    "link": "https://jobspresso.co/job/sr-copywriter-paid-media-hims-and-hers/"
                 }
             ]
         },
