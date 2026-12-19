@@ -1,12 +1,12 @@
 {
-    "last_update": "December 18, 2026 | 09:31 PM",
+    "last_update": "December 19, 2026 | 03:13 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[21:31:44] SUCCESS: Machine Learning (3 found)",
-        "[21:31:47] SUCCESS: Front-End / React (3 found)",
-        "[21:31:50] SUCCESS: Writing / Creative (3 found)",
-        "[21:31:53] SUCCESS: Virtual Assistant (0 found)"
+        "[03:13:03] SUCCESS: Machine Learning (3 found)",
+        "[03:13:06] SUCCESS: Front-End / React (3 found)",
+        "[03:13:08] SUCCESS: Writing / Creative (3 found)",
+        "[03:13:12] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Enterprise Account Executive-Wisconsin",
-                    "link": "https://remoteok.com/remote-jobs/remote-enterprise-account-executive-wisconsin-sailpoint-1139242"
+                    "position": "Lifecycle Value Manager, Metca",
+                    "link": "https://remoteok.com/remote-jobs/remote-lifecycle-value-manager-metca-everpure-1139254"
                 },
                 {
-                    "position": "Enterprise Account Executive",
-                    "link": "https://remoteok.com/remote-jobs/remote-enterprise-account-executive-zoom-1139241"
+                    "position": "AMER: Senior Analyst Relations Manager",
+                    "link": "https://remoteok.com/remote-jobs/remote-amer-senior-analyst-relations-manager-algolia-1139253"
                 }
             ]
         },
