@@ -1,12 +1,12 @@
 {
-    "last_update": "December 20, 2026 | 03:03 PM",
+    "last_update": "December 20, 2026 | 07:10 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[15:03:22] SUCCESS: Machine Learning (3 found)",
-        "[15:03:25] SUCCESS: Front-End / React (3 found)",
-        "[15:03:27] SUCCESS: Writing / Creative (3 found)",
-        "[15:03:31] SUCCESS: Virtual Assistant (0 found)"
+        "[19:10:10] SUCCESS: Machine Learning (3 found)",
+        "[19:10:13] SUCCESS: Front-End / React (3 found)",
+        "[19:10:15] SUCCESS: Writing / Creative (3 found)",
+        "[19:10:18] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "CMC Product Lead (Regulatory Consultant in Argentina)",
-                    "link": "https://remoteok.com/remote-jobs/remote-cmc-product-lead-regulatory-consultant-in-argentina-syneos-health-1139339"
+                    "position": "Senior Account Manager",
+                    "link": "https://remoteok.com/remote-jobs/remote-senior-account-manager-revx-1139342"
                 },
                 {
-                    "position": "Customer Engineering Manager",
-                    "link": "https://remoteok.com/remote-jobs/remote-customer-engineering-manager-browserstack-1139337"
+                    "position": "Senior Product Manager - Financials",
+                    "link": "https://remoteok.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341"
                 }
             ]
         },
