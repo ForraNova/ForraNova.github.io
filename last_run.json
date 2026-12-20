@@ -1,12 +1,12 @@
 {
-    "last_update": "December 20, 2026 | 02:57 AM",
+    "last_update": "December 20, 2026 | 09:02 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[02:57:06] SUCCESS: Machine Learning (3 found)",
-        "[02:57:09] SUCCESS: Front-End / React (3 found)",
-        "[02:57:11] SUCCESS: Writing / Creative (3 found)",
-        "[02:57:14] SUCCESS: Virtual Assistant (0 found)"
+        "[09:02:47] SUCCESS: Machine Learning (3 found)",
+        "[09:02:50] SUCCESS: Front-End / React (3 found)",
+        "[09:02:52] SUCCESS: Writing / Creative (3 found)",
+        "[09:02:55] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Regional Services Sales Manager - Incident Response Triage (Remote)",
-                    "link": "https://remoteok.com/remote-jobs/remote-regional-services-sales-manager-incident-response-triage-remote-crowdstrike-1139302"
+                    "position": "Procurement Excellence and AI Lead",
+                    "link": "https://remoteok.com/remote-jobs/remote-procurement-excellence-and-ai-lead-zoom-1139321"
                 },
                 {
-                    "position": "Account Director",
-                    "link": "https://remoteok.com/remote-jobs/remote-account-director-eversana-1139301"
+                    "position": "Senior Solution Architect",
+                    "link": "https://remoteok.com/remote-jobs/remote-senior-solution-architect-red-hat-1139320"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Senior Brand Copywriter",
+                    "link": "https://jobspresso.co/job/senior-brand-copywriter-chainguard/"
+                },
+                {
                     "position": "Senior Documentation Engineer",
                     "link": "https://jobspresso.co/job/senior-documentation-engineer-redpanda-data/"
                 },
                 {
                     "position": "ELA Assessment Item Writer/Editor",
                     "link": "https://jobspresso.co/job/ela-assessment-item-writer-editor-instructure/"
-                },
-                {
-                    "position": "Social Studies Assessment Item Writer/Editor",
-                    "link": "https://jobspresso.co/job/social-studies-assessment-item-writer-editor-instructure/"
                 }
             ]
         },
