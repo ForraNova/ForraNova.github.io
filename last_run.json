@@ -1,12 +1,12 @@
 {
-    "last_update": "December 20, 2026 | 09:02 AM",
+    "last_update": "December 20, 2026 | 03:03 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[09:02:47] SUCCESS: Machine Learning (3 found)",
-        "[09:02:50] SUCCESS: Front-End / React (3 found)",
-        "[09:02:52] SUCCESS: Writing / Creative (3 found)",
-        "[09:02:55] SUCCESS: Virtual Assistant (0 found)"
+        "[15:03:22] SUCCESS: Machine Learning (3 found)",
+        "[15:03:25] SUCCESS: Front-End / React (3 found)",
+        "[15:03:27] SUCCESS: Writing / Creative (3 found)",
+        "[15:03:31] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Procurement Excellence and AI Lead",
-                    "link": "https://remoteok.com/remote-jobs/remote-procurement-excellence-and-ai-lead-zoom-1139321"
+                    "position": "CMC Product Lead (Regulatory Consultant in Argentina)",
+                    "link": "https://remoteok.com/remote-jobs/remote-cmc-product-lead-regulatory-consultant-in-argentina-syneos-health-1139339"
                 },
                 {
-                    "position": "Senior Solution Architect",
-                    "link": "https://remoteok.com/remote-jobs/remote-senior-solution-architect-red-hat-1139320"
+                    "position": "Customer Engineering Manager",
+                    "link": "https://remoteok.com/remote-jobs/remote-customer-engineering-manager-browserstack-1139337"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Curriculum Content Developer",
+                    "link": "https://jobspresso.co/job/curriculum-content-developer-codeai/"
+                },
+                {
                     "position": "Senior Brand Copywriter",
                     "link": "https://jobspresso.co/job/senior-brand-copywriter-chainguard/"
                 },
                 {
                     "position": "Senior Documentation Engineer",
                     "link": "https://jobspresso.co/job/senior-documentation-engineer-redpanda-data/"
-                },
-                {
-                    "position": "ELA Assessment Item Writer/Editor",
-                    "link": "https://jobspresso.co/job/ela-assessment-item-writer-editor-instructure/"
                 }
             ]
         },
