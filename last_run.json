@@ -1,12 +1,12 @@
 {
-    "last_update": "December 21, 2026 | 12:11 AM",
+    "last_update": "December 21, 2026 | 10:00 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[00:11:34] SUCCESS: Machine Learning (3 found)",
-        "[00:11:37] SUCCESS: Front-End / React (3 found)",
-        "[00:11:40] SUCCESS: Writing / Creative (3 found)",
-        "[00:11:43] SUCCESS: Virtual Assistant (0 found)"
+        "[09:59:54] SUCCESS: Machine Learning (3 found)",
+        "[09:59:57] SUCCESS: Front-End / React (3 found)",
+        "[09:59:59] SUCCESS: Writing / Creative (3 found)",
+        "[10:00:02] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Senior Manager, Software Engineering",
-                    "link": "https://remoteok.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343"
+                    "position": "Regional HR Manager",
+                    "link": "https://remoteok.com/remote-jobs/remote-regional-hr-manager-act-1139360"
                 },
                 {
-                    "position": "Senior Account Manager",
-                    "link": "https://remoteok.com/remote-jobs/remote-senior-account-manager-revx-1139342"
+                    "position": "Sr. Automation QA Engineer",
+                    "link": "https://remoteok.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357"
                 }
             ]
         },
