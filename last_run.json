@@ -1,12 +1,12 @@
 {
-    "last_update": "December 21, 2026 | 10:00 AM",
+    "last_update": "December 21, 2026 | 08:41 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[09:59:54] SUCCESS: Machine Learning (3 found)",
-        "[09:59:57] SUCCESS: Front-End / React (3 found)",
-        "[09:59:59] SUCCESS: Writing / Creative (3 found)",
-        "[10:00:02] SUCCESS: Virtual Assistant (0 found)"
+        "[20:40:56] SUCCESS: Machine Learning (3 found)",
+        "[20:40:59] SUCCESS: Front-End / React (3 found)",
+        "[20:41:01] SUCCESS: Writing / Creative (3 found)",
+        "[20:41:04] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Regional HR Manager",
-                    "link": "https://remoteok.com/remote-jobs/remote-regional-hr-manager-act-1139360"
+                    "position": "Associate Client Manager",
+                    "link": "https://remoteok.com/remote-jobs/remote-associate-client-manager-nielseniq-1139376"
                 },
                 {
-                    "position": "Sr. Automation QA Engineer",
-                    "link": "https://remoteok.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357"
+                    "position": "GTM Data Lead",
+                    "link": "https://remoteok.com/remote-jobs/remote-gtm-data-lead-clickhouse-1139375"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
-                    "position": "Associate, Clinical Content",
-                    "link": "https://jobspresso.co/job/associate-clinical-content-flatiron-health/"
+                    "position": "Sleeper Sports Team Content Curator",
+                    "link": "https://jobspresso.co/job/sleeper-sports-team-content-curator-sleeper/"
                 },
                 {
-                    "position": "Curriculum Content Developer",
-                    "link": "https://jobspresso.co/job/curriculum-content-developer-codeai/"
+                    "position": "Sleeper UFC/F1/Tennis/Golf Content Curators",
+                    "link": "https://jobspresso.co/job/sleeper-ufc-f1-tennis-golf-content-curators-sleeper/"
                 },
                 {
-                    "position": "Senior Brand Copywriter",
-                    "link": "https://jobspresso.co/job/senior-brand-copywriter-chainguard/"
+                    "position": "Senior Editor, Local Reporting Network",
+                    "link": "https://jobspresso.co/job/senior-editor-local-reporting-network-propublica/"
                 }
             ]
         },
