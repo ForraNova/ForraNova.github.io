@@ -1,12 +1,12 @@
 {
-    "last_update": "December 20, 2026 | 07:10 PM",
+    "last_update": "December 21, 2026 | 12:11 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[19:10:10] SUCCESS: Machine Learning (3 found)",
-        "[19:10:13] SUCCESS: Front-End / React (3 found)",
-        "[19:10:15] SUCCESS: Writing / Creative (3 found)",
-        "[19:10:18] SUCCESS: Virtual Assistant (0 found)"
+        "[00:11:34] SUCCESS: Machine Learning (3 found)",
+        "[00:11:37] SUCCESS: Front-End / React (3 found)",
+        "[00:11:40] SUCCESS: Writing / Creative (3 found)",
+        "[00:11:43] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Senior Account Manager",
-                    "link": "https://remoteok.com/remote-jobs/remote-senior-account-manager-revx-1139342"
+                    "position": "Senior Manager, Software Engineering",
+                    "link": "https://remoteok.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343"
                 },
                 {
-                    "position": "Senior Product Manager - Financials",
-                    "link": "https://remoteok.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341"
+                    "position": "Senior Account Manager",
+                    "link": "https://remoteok.com/remote-jobs/remote-senior-account-manager-revx-1139342"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Associate, Clinical Content",
+                    "link": "https://jobspresso.co/job/associate-clinical-content-flatiron-health/"
+                },
+                {
                     "position": "Curriculum Content Developer",
                     "link": "https://jobspresso.co/job/curriculum-content-developer-codeai/"
                 },
                 {
                     "position": "Senior Brand Copywriter",
                     "link": "https://jobspresso.co/job/senior-brand-copywriter-chainguard/"
-                },
-                {
-                    "position": "Senior Documentation Engineer",
-                    "link": "https://jobspresso.co/job/senior-documentation-engineer-redpanda-data/"
                 }
             ]
         },
