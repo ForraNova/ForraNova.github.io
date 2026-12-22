@@ -1,12 +1,12 @@
 {
-    "last_update": "December 22, 2026 | 09:47 AM",
+    "last_update": "December 22, 2026 | 06:36 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[09:47:32] SUCCESS: Machine Learning (3 found)",
-        "[09:47:35] SUCCESS: Front-End / React (3 found)",
-        "[09:47:37] SUCCESS: Writing / Creative (3 found)",
-        "[09:47:40] SUCCESS: Virtual Assistant (0 found)"
+        "[18:36:46] SUCCESS: Machine Learning (3 found)",
+        "[18:36:48] SUCCESS: Front-End / React (3 found)",
+        "[18:36:51] SUCCESS: Writing / Creative (3 found)",
+        "[18:36:55] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Business Finance Manager",
-                    "link": "https://remoteok.com/remote-jobs/remote-business-finance-manager-lyzr-inc-1139406"
+                    "position": "Associate Creative Director, Market Access",
+                    "link": "https://remoteok.com/remote-jobs/remote-associate-creative-director-market-access-eversana-1139422"
                 },
                 {
-                    "position": "Principal Product Manager, AI Systems (Remote)",
-                    "link": "https://remoteok.com/remote-jobs/remote-principal-product-manager-ai-systems-remote-crowdstrike-1139401"
+                    "position": "Manager, AI Implementation (Firm Library & Integrations)",
+                    "link": "https://remoteok.com/remote-jobs/remote-manager-ai-implementation-firm-library-integrations-thomson-reuters-1139421"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Web Content Specialist",
+                    "link": "https://jobspresso.co/job/web-content-specialist-zendesk/"
+                },
+                {
                     "position": "Internal Communications, Senior Manager",
                     "link": "https://jobspresso.co/job/internal-communications-senior-manager-demandbase/"
                 },
                 {
                     "position": "Director, Editorial Booking",
                     "link": "https://jobspresso.co/job/director-editorial-booking-axios/"
-                },
-                {
-                    "position": "Sleeper Sports Team Content Curator",
-                    "link": "https://jobspresso.co/job/sleeper-sports-team-content-curator-sleeper/"
                 }
             ]
         },
