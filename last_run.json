@@ -1,12 +1,12 @@
 {
-    "last_update": "December 22, 2026 | 02:34 AM",
+    "last_update": "December 22, 2026 | 09:47 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[02:34:15] SUCCESS: Machine Learning (3 found)",
-        "[02:34:18] SUCCESS: Front-End / React (3 found)",
-        "[02:34:21] SUCCESS: Writing / Creative (3 found)",
-        "[02:34:24] SUCCESS: Virtual Assistant (0 found)"
+        "[09:47:32] SUCCESS: Machine Learning (3 found)",
+        "[09:47:35] SUCCESS: Front-End / React (3 found)",
+        "[09:47:37] SUCCESS: Writing / Creative (3 found)",
+        "[09:47:40] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Trust & Safety Policy - Senior User Rights Policy Senior Specialist (IE)",
-                    "link": "https://remoteok.com/remote-jobs/remote-trust-safety-policy-senior-user-rights-policy-senior-specialist-ie-reddit-1139395"
+                    "position": "Business Finance Manager",
+                    "link": "https://remoteok.com/remote-jobs/remote-business-finance-manager-lyzr-inc-1139406"
                 },
                 {
-                    "position": "Renewals Manager - DACH",
-                    "link": "https://remoteok.com/remote-jobs/remote-renewals-manager-dach-gitlab-1139394"
+                    "position": "Principal Product Manager, AI Systems (Remote)",
+                    "link": "https://remoteok.com/remote-jobs/remote-principal-product-manager-ai-systems-remote-crowdstrike-1139401"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Internal Communications, Senior Manager",
+                    "link": "https://jobspresso.co/job/internal-communications-senior-manager-demandbase/"
+                },
+                {
+                    "position": "Director, Editorial Booking",
+                    "link": "https://jobspresso.co/job/director-editorial-booking-axios/"
+                },
+                {
                     "position": "Sleeper Sports Team Content Curator",
                     "link": "https://jobspresso.co/job/sleeper-sports-team-content-curator-sleeper/"
-                },
-                {
-                    "position": "Sleeper UFC/F1/Tennis/Golf Content Curators",
-                    "link": "https://jobspresso.co/job/sleeper-ufc-f1-tennis-golf-content-curators-sleeper/"
-                },
-                {
-                    "position": "Senior Editor, Local Reporting Network",
-                    "link": "https://jobspresso.co/job/senior-editor-local-reporting-network-propublica/"
                 }
             ]
         },
