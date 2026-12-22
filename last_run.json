@@ -1,12 +1,12 @@
 {
-    "last_update": "December 21, 2026 | 08:41 PM",
+    "last_update": "December 22, 2026 | 02:34 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[20:40:56] SUCCESS: Machine Learning (3 found)",
-        "[20:40:59] SUCCESS: Front-End / React (3 found)",
-        "[20:41:01] SUCCESS: Writing / Creative (3 found)",
-        "[20:41:04] SUCCESS: Virtual Assistant (0 found)"
+        "[02:34:15] SUCCESS: Machine Learning (3 found)",
+        "[02:34:18] SUCCESS: Front-End / React (3 found)",
+        "[02:34:21] SUCCESS: Writing / Creative (3 found)",
+        "[02:34:24] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Associate Client Manager",
-                    "link": "https://remoteok.com/remote-jobs/remote-associate-client-manager-nielseniq-1139376"
+                    "position": "Trust & Safety Policy - Senior User Rights Policy Senior Specialist (IE)",
+                    "link": "https://remoteok.com/remote-jobs/remote-trust-safety-policy-senior-user-rights-policy-senior-specialist-ie-reddit-1139395"
                 },
                 {
-                    "position": "GTM Data Lead",
-                    "link": "https://remoteok.com/remote-jobs/remote-gtm-data-lead-clickhouse-1139375"
+                    "position": "Renewals Manager - DACH",
+                    "link": "https://remoteok.com/remote-jobs/remote-renewals-manager-dach-gitlab-1139394"
                 }
             ]
         },
