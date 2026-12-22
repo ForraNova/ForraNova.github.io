@@ -1,0 +1,7 @@
+clip_file,subject_matches_prompt_1_to_5,motion_natural_1_to_5,faces_and_hands_1_to_5,no_odd_text_or_logos_1_to_5,consistent_with_other_clips_1_to_5,total_out_of_25,decision_keep_fix_discard,note
+bakery-shot01-v1.mp4,4,3,3,2,4,16,fix,Signboard text is gibberish. Add no text on signs
+bakery-shot03-v3.mp4,5,4,4,5,4,22,keep,Ready for editing
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,

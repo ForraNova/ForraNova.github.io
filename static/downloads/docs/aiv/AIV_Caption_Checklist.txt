@@ -1,0 +1,13 @@
+AIV CAPTION CHECKLIST
+
+Tick every box before you export.
+
+[ ] Captions were generated from the clean voice track, before music was added.
+[ ] I read every caption line aloud and fixed wrong words, especially names and places.
+[ ] Naira amounts, phone numbers and dates are correct.
+[ ] No line is longer than about 35 characters, and no caption has more than two lines.
+[ ] Each caption stays on screen long enough to read (at least one second).
+[ ] Caption text is large, high contrast and inside the safe area (not under app buttons).
+[ ] Caption style is the same in every scene.
+[ ] I saved a separate caption file (SRT) if my editor allows it.
+[ ] I watched the video once with the sound off to confirm it still makes sense.

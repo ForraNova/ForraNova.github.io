@@ -1,0 +1,11 @@
+prompt_id,purpose,shot_type,subject,action,setting,camera,light,style,full_prompt,tool_used,result_score_1_to_5,improved_prompt
+P01,Opening shot of the bakery,wide establishing shot,a small street bakery with a green signboard,customers queue outside,morning in Port Harcourt,slow push in,warm early sunlight,realistic documentary,"Wide establishing shot of a small street bakery with a green signboard, customers queueing outside, morning in Port Harcourt, slow push in, warm early sunlight, realistic documentary style",Example Tool A,3,Add the words steady camera and no text on the signboard
+P02,Close up of bread,close up,hands placing hot bread on a wooden tray,gentle steam rises,inside a clean bakery,static camera,soft window light,realistic,"Close up of hands placing hot bread on a wooden tray, gentle steam rising, inside a clean bakery, static camera, soft window light, realistic style",Example Tool A,4,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,

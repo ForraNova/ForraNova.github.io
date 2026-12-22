@@ -1,0 +1,9 @@
+cue_no,start_second,end_second,audio_type,file_name,source_and_licence,volume_level_note,fade_in_out,notes
+1,0,45,music,bakery-music-v1.mp3,YouTube Audio Library track (attribution needed: check),low under voice,fade in 1s and fade out 2s,Warm acoustic track
+2,0,45,voiceover,bakery-voice-v2.mp3,my own recording,clear and loudest,none,Recorded in a quiet room
+3,12,14,sound effect,oven-door.mp3,YouTube Audio Library sound effect,medium,none,Plays when bread comes out
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,

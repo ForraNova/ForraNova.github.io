@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIV Storyboard Sheet</title>
+<style>
+body{font-family:Arial,Helvetica,sans-serif;margin:16px;color:#111}
+h1{font-size:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.panel{border:2px solid #222;border-radius:6px;padding:8px}
+.frame{border:1px dashed #666;height:130px;margin-bottom:6px;display:flex;align-items:center;justify-content:center;color:#777;font-size:13px}
+label{display:block;font-size:12px;margin-top:4px}
+textarea{width:100%;box-sizing:border-box;font-size:13px}
+@media print{.noprint{display:none}}
+</style></head><body>
+<h1>AIV Storyboard Sheet</h1>
+<p class="noprint">Fill every panel on screen, then print or save as PDF. Draw or paste a picture in each frame. Use simple stick figures if you wish.</p>
+<p>Project: <input type="text" size="30"> Date: <input type="text" size="12"></p>
+<div class="grid" id="g"></div>
+<script>
+var g=document.getElementById('g'),h='';
+for(var i=1;i<=8;i++){h+='<div class="panel"><div class="frame">Frame '+i+' (draw here)</div><label>Shot type and camera move</label><textarea rows="2"></textarea><label>What happens</label><textarea rows="2"></textarea><label>Voice line or sound</label><textarea rows="2"></textarea><label>Seconds</label><input type="text" size="4"></div>';}
+g.innerHTML=h;
+</script></body></html>

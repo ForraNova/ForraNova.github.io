@@ -1,0 +1,24 @@
+AIV CHARACTER AND STYLE SHEET
+
+PROJECT:
+
+CHARACTER NAME (invented, not a real person):
+AGE GROUP (child, teenager, adult, elder):
+FACE AND HAIR (describe in plain words):
+CLOTHES (colours, patterns, items):
+ONE EASY-TO-REPEAT DETAIL (for example a yellow apron, round glasses, a green cap):
+CHARACTER LOCK SENTENCE (copy this exact sentence into every prompt):
+
+WORLD AND STYLE
+VISUAL STYLE (realistic, cartoon, watercolour, 3D animation):
+COLOUR PALETTE (three to five colours):
+LIGHT (morning sun, warm indoor light, night street):
+PLACES (list the three places your story uses):
+THINGS TO AVOID (for example no text on signs, no extra fingers, no logos):
+
+STYLE LOCK SENTENCE (copy this exact sentence into every prompt):
+
+SAMPLE (fictional)
+CHARACTER NAME: Mama Ngozi (invented)
+CHARACTER LOCK SENTENCE: A cheerful woman in her fifties with short grey hair, a yellow apron and round glasses
+STYLE LOCK SENTENCE: Realistic documentary style, warm morning light, green and yellow colour palette

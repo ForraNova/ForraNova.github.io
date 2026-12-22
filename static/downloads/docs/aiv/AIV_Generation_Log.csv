@@ -1,0 +1,9 @@
+date,project,shot_number,tool,mode,prompt_version,settings,credits_used,result_score_1_to_5,keep_yes_no,what_to_change_next
+2026-12-21,bakery,03,Example Tool A,image to video,v2,5 seconds 9 by 16,10,3,no,Hands look bent. Say the baker holds the tray with both hands
+2026-12-21,bakery,03,Example Tool A,image to video,v3,5 seconds 9 by 16,10,5,yes,Keep. Save as bakery-shot03-v3.mp4
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,

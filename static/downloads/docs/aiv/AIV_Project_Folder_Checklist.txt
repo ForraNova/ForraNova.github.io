@@ -1,0 +1,25 @@
+AIV PROJECT FOLDER CHECKLIST
+ForraNova Academy - AI Video Generation
+
+Create one main folder called AIV_Studio. Inside it make these eight folders.
+Tick each box when the folder exists.
+
+[ ] 01_Plan          scripts, shot lists, storyboards, client briefs
+[ ] 02_Prompts       your prompt bank and prompt notes
+[ ] 03_Images        reference images, character images, scene images
+[ ] 04_Clips         every generated video clip (keep the good and the bad ones)
+[ ] 05_Audio         voiceover, music, sound effects
+[ ] 06_Edit          your editor project files and caption files
+[ ] 07_Exports       finished videos ready to publish
+[ ] 08_Records       consent forms, licence notes, generation log, receipts
+
+NAMING RULE FOR EVERY FILE
+Use this pattern: project-shot-version.extension
+Example: bakery-shot03-v2.mp4
+Never use spaces. Never call a file "final". Use v1, v2, v3.
+
+BACKUP RULE
+Keep two copies of 07_Exports and 08_Records: one on your device and one in the cloud or on a flash drive.
+
+SAFETY RULE
+Never save passwords, bank details or identity card photos inside this folder.

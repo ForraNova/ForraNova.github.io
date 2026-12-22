@@ -1,0 +1,20 @@
+AIV EXPORT CHECKLIST
+
+BEFORE YOU EXPORT
+[ ] Project ratio is correct: 9 by 16 vertical for TikTok, Reels, Shorts and WhatsApp status; 16 by 9 for YouTube long videos.
+[ ] Total length is right for the platform.
+[ ] Voice is clear. Music is lower than voice. No sound is distorted.
+[ ] Captions are checked (see AIV_Caption_Checklist.txt).
+[ ] First 3 seconds hold attention.
+[ ] Last 3 seconds contain the call to action.
+
+EXPORT SETTINGS TO TRY FIRST
+Format: MP4
+Resolution: 1080 by 1920 for vertical, 1920 by 1080 for horizontal (use 720p if your phone or data is slow)
+Frame rate: the same as your clips (usually 24 or 30)
+
+AFTER EXPORT
+[ ] Open the exported file on a phone and watch it from start to end.
+[ ] Check file size is small enough to send on WhatsApp.
+[ ] Name it project-platform-v1.mp4 and move it to 07_Exports.
+[ ] Keep the editor project file in 06_Edit.

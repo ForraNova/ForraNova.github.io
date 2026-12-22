@@ -1,0 +1,27 @@
+AIV VOICEOVER SCRIPT TEMPLATE (written to be read aloud)
+
+RULES
+1. One idea per sentence. Keep every sentence under 15 words.
+2. Write numbers as words when you want a certain reading, for example twenty five naira.
+3. Mark pauses with a full stop. Mark a longer pause with a new line.
+4. Spell out names that may be misread by writing them the way they sound in brackets.
+5. Read it aloud once with a timer. Two words per second is a safe speed.
+
+PROJECT:
+VOICE (own voice, friend with consent, text to speech):
+TARGET LENGTH (seconds):
+
+LINE 1 (scene 1):
+LINE 2 (scene 2):
+LINE 3 (scene 3):
+LINE 4 (scene 4):
+LINE 5 (scene 5):
+CALL TO ACTION LINE:
+
+TIMER TEST RESULT (seconds when read aloud):
+ADJUSTMENT NEEDED:
+
+SAMPLE (fictional)
+LINE 1: Every morning in Port Harcourt, Mama Ngozi lights her oven at five.
+LINE 2: Her bread is soft, fresh and fairly priced.
+CALL TO ACTION LINE: Send us a message on WhatsApp and order today.
