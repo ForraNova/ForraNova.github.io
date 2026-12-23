@@ -1,12 +1,12 @@
 {
-    "last_update": "December 23, 2026 | 12:59 AM",
+    "last_update": "December 23, 2026 | 09:28 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[00:58:54] SUCCESS: Machine Learning (3 found)",
-        "[00:58:58] SUCCESS: Front-End / React (3 found)",
-        "[00:59:00] SUCCESS: Writing / Creative (3 found)",
-        "[00:59:03] SUCCESS: Virtual Assistant (0 found)"
+        "[09:28:16] SUCCESS: Machine Learning (3 found)",
+        "[09:28:19] SUCCESS: Front-End / React (3 found)",
+        "[09:28:21] SUCCESS: Writing / Creative (3 found)",
+        "[09:28:25] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Staff Software Engineer - Backend",
-                    "link": "https://remoteok.com/remote-jobs/remote-staff-software-engineer-backend-agiloft-1139441"
+                    "position": "System Software Integration and CI Engineer",
+                    "link": "https://remoteok.com/remote-jobs/remote-system-software-integration-and-ci-engineer-nvidia-1139457"
                 },
                 {
-                    "position": "Director, Corporate Strategy",
-                    "link": "https://remoteok.com/remote-jobs/remote-director-corporate-strategy-lyra-health-1139440"
+                    "position": "Senior Contract Lifecycle Management Administrator",
+                    "link": "https://remoteok.com/remote-jobs/remote-senior-contract-lifecycle-management-administrator-nvidia-1139455"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "French (France) Multimedia Content Reviewer",
+                    "link": "https://jobspresso.co/job/french-france-multimedia-content-reviewer-welo-global/"
+                },
+                {
                     "position": "Sr. Medical Writing Director",
                     "link": "https://jobspresso.co/job/sr-medical-writing-director-enveda/"
                 },
                 {
                     "position": "Web Content Specialist",
                     "link": "https://jobspresso.co/job/web-content-specialist-zendesk/"
-                },
-                {
-                    "position": "Internal Communications, Senior Manager",
-                    "link": "https://jobspresso.co/job/internal-communications-senior-manager-demandbase/"
                 }
             ]
         },
