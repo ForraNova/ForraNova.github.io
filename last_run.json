@@ -1,12 +1,12 @@
 {
-    "last_update": "December 22, 2026 | 06:36 PM",
+    "last_update": "December 23, 2026 | 12:59 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[18:36:46] SUCCESS: Machine Learning (3 found)",
-        "[18:36:48] SUCCESS: Front-End / React (3 found)",
-        "[18:36:51] SUCCESS: Writing / Creative (3 found)",
-        "[18:36:55] SUCCESS: Virtual Assistant (0 found)"
+        "[00:58:54] SUCCESS: Machine Learning (3 found)",
+        "[00:58:58] SUCCESS: Front-End / React (3 found)",
+        "[00:59:00] SUCCESS: Writing / Creative (3 found)",
+        "[00:59:03] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Associate Creative Director, Market Access",
-                    "link": "https://remoteok.com/remote-jobs/remote-associate-creative-director-market-access-eversana-1139422"
+                    "position": "Staff Software Engineer - Backend",
+                    "link": "https://remoteok.com/remote-jobs/remote-staff-software-engineer-backend-agiloft-1139441"
                 },
                 {
-                    "position": "Manager, AI Implementation (Firm Library & Integrations)",
-                    "link": "https://remoteok.com/remote-jobs/remote-manager-ai-implementation-firm-library-integrations-thomson-reuters-1139421"
+                    "position": "Director, Corporate Strategy",
+                    "link": "https://remoteok.com/remote-jobs/remote-director-corporate-strategy-lyra-health-1139440"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Sr. Medical Writing Director",
+                    "link": "https://jobspresso.co/job/sr-medical-writing-director-enveda/"
+                },
+                {
                     "position": "Web Content Specialist",
                     "link": "https://jobspresso.co/job/web-content-specialist-zendesk/"
                 },
                 {
                     "position": "Internal Communications, Senior Manager",
                     "link": "https://jobspresso.co/job/internal-communications-senior-manager-demandbase/"
-                },
-                {
-                    "position": "Director, Editorial Booking",
-                    "link": "https://jobspresso.co/job/director-editorial-booking-axios/"
                 }
             ]
         },
