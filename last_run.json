@@ -1,12 +1,12 @@
 {
-    "last_update": "December 24, 2026 | 09:45 AM",
+    "last_update": "December 24, 2026 | 06:10 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[09:44:53] SUCCESS: Machine Learning (3 found)",
-        "[09:44:56] SUCCESS: Front-End / React (3 found)",
-        "[09:44:58] SUCCESS: Writing / Creative (3 found)",
-        "[09:45:01] SUCCESS: Virtual Assistant (0 found)"
+        "[18:10:26] SUCCESS: Machine Learning (3 found)",
+        "[18:10:29] SUCCESS: Front-End / React (3 found)",
+        "[18:10:31] SUCCESS: Writing / Creative (3 found)",
+        "[18:10:34] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "AI/ML Engineer",
-                    "link": "https://remoteok.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508"
+                    "position": "Director, Account Management - Digital Partnerships & Fintech",
+                    "link": "https://remoteok.com/remote-jobs/remote-director-account-management-digital-partnerships-fintech-mastercard-1139518"
                 },
                 {
-                    "position": "CUDA Python Technical Product Manager",
-                    "link": "https://remoteok.com/remote-jobs/remote-cuda-python-technical-product-manager-nvidia-1139507"
+                    "position": "Principal Biostatistician - Biomarker - Anywhere in Europe",
+                    "link": "https://remoteok.com/remote-jobs/remote-principal-biostatistician-biomarker-anywhere-in-europe-syneos-health-1139514"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
-                    "position": "French (France) Multimedia Content Reviewer",
-                    "link": "https://jobspresso.co/job/french-france-multimedia-content-reviewer-welo-global/"
+                    "position": "Math Curriculum Designer, Grades 6-12",
+                    "link": "https://jobspresso.co/job/math-curriculum-designer-grades-6-12-ixl-learning/"
                 },
                 {
-                    "position": "Sr. Medical Writing Director",
-                    "link": "https://jobspresso.co/job/sr-medical-writing-director-enveda/"
+                    "position": "Instructional Designer, OSINT Training \u2013 TRM Academy",
+                    "link": "https://jobspresso.co/job/instructional-designer-osint-training-trm-academy-trm-labs/"
                 },
                 {
-                    "position": "Web Content Specialist",
-                    "link": "https://jobspresso.co/job/web-content-specialist-zendesk/"
+                    "position": "Senior Writer, Content Marketing",
+                    "link": "https://jobspresso.co/job/senior-writer-content-marketing-flodesk/"
                 }
             ]
         },
