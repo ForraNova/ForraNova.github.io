@@ -1,12 +1,12 @@
 {
-    "last_update": "December 24, 2026 | 01:11 AM",
+    "last_update": "December 24, 2026 | 09:45 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[01:11:11] SUCCESS: Machine Learning (3 found)",
-        "[01:11:13] SUCCESS: Front-End / React (3 found)",
-        "[01:11:16] SUCCESS: Writing / Creative (3 found)",
-        "[01:11:19] SUCCESS: Virtual Assistant (0 found)"
+        "[09:44:53] SUCCESS: Machine Learning (3 found)",
+        "[09:44:56] SUCCESS: Front-End / React (3 found)",
+        "[09:44:58] SUCCESS: Writing / Creative (3 found)",
+        "[09:45:01] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Creative Director",
-                    "link": "https://remoteok.com/remote-jobs/remote-creative-director-lattice-1139491"
+                    "position": "AI/ML Engineer",
+                    "link": "https://remoteok.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508"
                 },
                 {
-                    "position": "Sales Operations Analyst",
-                    "link": "https://remoteok.com/remote-jobs/remote-sales-operations-analyst-coalfire-1139490"
+                    "position": "CUDA Python Technical Product Manager",
+                    "link": "https://remoteok.com/remote-jobs/remote-cuda-python-technical-product-manager-nvidia-1139507"
                 }
             ]
         },
