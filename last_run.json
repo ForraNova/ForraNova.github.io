@@ -1,12 +1,12 @@
 {
-    "last_update": "December 24, 2026 | 06:10 PM",
+    "last_update": "December 25, 2026 | 01:03 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[18:10:26] SUCCESS: Machine Learning (3 found)",
-        "[18:10:29] SUCCESS: Front-End / React (3 found)",
-        "[18:10:31] SUCCESS: Writing / Creative (3 found)",
-        "[18:10:34] SUCCESS: Virtual Assistant (0 found)"
+        "[01:03:14] SUCCESS: Machine Learning (3 found)",
+        "[01:03:17] SUCCESS: Front-End / React (3 found)",
+        "[01:03:19] SUCCESS: Writing / Creative (3 found)",
+        "[01:03:22] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Director, Account Management - Digital Partnerships & Fintech",
-                    "link": "https://remoteok.com/remote-jobs/remote-director-account-management-digital-partnerships-fintech-mastercard-1139518"
+                    "position": "Senior Revenue Analytics Analyst",
+                    "link": "https://remoteok.com/remote-jobs/remote-senior-revenue-analytics-analyst-gitlab-1139522"
                 },
                 {
-                    "position": "Principal Biostatistician - Biomarker - Anywhere in Europe",
-                    "link": "https://remoteok.com/remote-jobs/remote-principal-biostatistician-biomarker-anywhere-in-europe-syneos-health-1139514"
+                    "position": "Engineering Manager, Trigger and Catalogue",
+                    "link": "https://remoteok.com/remote-jobs/remote-engineering-manager-trigger-and-catalogue-gitlab-1139521"
                 }
             ]
         },
