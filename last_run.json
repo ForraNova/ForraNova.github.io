@@ -1,12 +1,12 @@
 {
-    "last_update": "December 25, 2026 | 09:46 AM",
+    "last_update": "December 25, 2026 | 06:09 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[09:46:39] SUCCESS: Machine Learning (3 found)",
-        "[09:46:41] SUCCESS: Front-End / React (3 found)",
-        "[09:46:43] SUCCESS: Writing / Creative (3 found)",
-        "[09:46:46] SUCCESS: Virtual Assistant (0 found)"
+        "[18:09:43] SUCCESS: Machine Learning (3 found)",
+        "[18:09:46] SUCCESS: Front-End / React (3 found)",
+        "[18:09:48] SUCCESS: Writing / Creative (3 found)",
+        "[18:09:51] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Platform Professional Services Architect (Remote, MEX)",
-                    "link": "https://remoteok.com/remote-jobs/remote-platform-professional-services-architect-remote-mex-crowdstrike-1139527"
+                    "position": "Program Manager, Customer Data & AI Enablement",
+                    "link": "https://remoteok.com/remote-jobs/remote-program-manager-customer-data-ai-enablement-thomson-reuters-1139529"
                 },
                 {
-                    "position": "Platform Professional Services Consultant (Remote)",
-                    "link": "https://remoteok.com/remote-jobs/remote-platform-professional-services-consultant-remote-crowdstrike-1139526"
+                    "position": "Platform Professional Services Architect (Remote, MEX)",
+                    "link": "https://remoteok.com/remote-jobs/remote-platform-professional-services-architect-remote-mex-crowdstrike-1139527"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Lead Copywriter, Performance TV",
+                    "link": "https://jobspresso.co/job/lead-copywriter-performance-tv-hims-and-hers/"
+                },
+                {
                     "position": "Math Curriculum Designer, Grades 6-12",
                     "link": "https://jobspresso.co/job/math-curriculum-designer-grades-6-12-ixl-learning/"
                 },
                 {
                     "position": "Instructional Designer, OSINT Training \u2013 TRM Academy",
                     "link": "https://jobspresso.co/job/instructional-designer-osint-training-trm-academy-trm-labs/"
-                },
-                {
-                    "position": "Senior Writer, Content Marketing",
-                    "link": "https://jobspresso.co/job/senior-writer-content-marketing-flodesk/"
                 }
             ]
         },
