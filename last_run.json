@@ -1,12 +1,12 @@
 {
-    "last_update": "December 25, 2026 | 01:03 AM",
+    "last_update": "December 25, 2026 | 09:46 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[01:03:14] SUCCESS: Machine Learning (3 found)",
-        "[01:03:17] SUCCESS: Front-End / React (3 found)",
-        "[01:03:19] SUCCESS: Writing / Creative (3 found)",
-        "[01:03:22] SUCCESS: Virtual Assistant (0 found)"
+        "[09:46:39] SUCCESS: Machine Learning (3 found)",
+        "[09:46:41] SUCCESS: Front-End / React (3 found)",
+        "[09:46:43] SUCCESS: Writing / Creative (3 found)",
+        "[09:46:46] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Senior Revenue Analytics Analyst",
-                    "link": "https://remoteok.com/remote-jobs/remote-senior-revenue-analytics-analyst-gitlab-1139522"
+                    "position": "Platform Professional Services Architect (Remote, MEX)",
+                    "link": "https://remoteok.com/remote-jobs/remote-platform-professional-services-architect-remote-mex-crowdstrike-1139527"
                 },
                 {
-                    "position": "Engineering Manager, Trigger and Catalogue",
-                    "link": "https://remoteok.com/remote-jobs/remote-engineering-manager-trigger-and-catalogue-gitlab-1139521"
+                    "position": "Platform Professional Services Consultant (Remote)",
+                    "link": "https://remoteok.com/remote-jobs/remote-platform-professional-services-consultant-remote-crowdstrike-1139526"
                 }
             ]
         },
