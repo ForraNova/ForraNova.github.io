@@ -1,12 +1,12 @@
 {
-    "last_update": "December 25, 2026 | 06:09 PM",
+    "last_update": "December 26, 2026 | 12:50 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[18:09:43] SUCCESS: Machine Learning (3 found)",
-        "[18:09:46] SUCCESS: Front-End / React (3 found)",
-        "[18:09:48] SUCCESS: Writing / Creative (3 found)",
-        "[18:09:51] SUCCESS: Virtual Assistant (0 found)"
+        "[00:49:49] SUCCESS: Machine Learning (3 found)",
+        "[00:49:51] SUCCESS: Front-End / React (3 found)",
+        "[00:49:54] SUCCESS: Writing / Creative (3 found)",
+        "[00:49:57] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Program Manager, Customer Data & AI Enablement",
-                    "link": "https://remoteok.com/remote-jobs/remote-program-manager-customer-data-ai-enablement-thomson-reuters-1139529"
+                    "position": "Senior Marketing Orchestration Manager",
+                    "link": "https://remoteok.com/remote-jobs/remote-senior-marketing-orchestration-manager-ping-identity-1139533"
                 },
                 {
-                    "position": "Platform Professional Services Architect (Remote, MEX)",
-                    "link": "https://remoteok.com/remote-jobs/remote-platform-professional-services-architect-remote-mex-crowdstrike-1139527"
+                    "position": "Product Support Representative",
+                    "link": "https://remoteok.com/remote-jobs/remote-product-support-representative-dropbox-1139532"
                 }
             ]
         },
@@ -30,16 +30,16 @@
             "query": "Front-End / React",
             "jobs": [
                 {
+                    "position": "Full Stack Software Engineer",
+                    "link": "https://remoteok.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530"
+                },
+                {
                     "position": "Senior Engineering Manager",
                     "link": "https://remoteok.com/remote-jobs/remote-senior-engineering-manager-nectar-1139217"
                 },
                 {
                     "position": "Software Engineer",
                     "link": "https://remoteok.com/remote-jobs/remote-software-engineer-bhg-financial-1138680"
-                },
-                {
-                    "position": "Senior Software Developer",
-                    "link": "https://remoteok.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202"
                 }
             ]
         },
