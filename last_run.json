@@ -1,12 +1,12 @@
 {
-    "last_update": "December 26, 2026 | 12:50 AM",
+    "last_update": "December 26, 2026 | 09:24 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[00:49:49] SUCCESS: Machine Learning (3 found)",
-        "[00:49:51] SUCCESS: Front-End / React (3 found)",
-        "[00:49:54] SUCCESS: Writing / Creative (3 found)",
-        "[00:49:57] SUCCESS: Virtual Assistant (0 found)"
+        "[09:24:43] SUCCESS: Machine Learning (3 found)",
+        "[09:24:46] SUCCESS: Front-End / React (3 found)",
+        "[09:24:48] SUCCESS: Writing / Creative (3 found)",
+        "[09:24:56] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Senior Marketing Orchestration Manager",
-                    "link": "https://remoteok.com/remote-jobs/remote-senior-marketing-orchestration-manager-ping-identity-1139533"
+                    "position": "Director, Federal PPS & Partner Delivery (Remote)",
+                    "link": "https://remoteok.com/remote-jobs/remote-director-federal-pps-partner-delivery-remote-crowdstrike-1139536"
                 },
                 {
-                    "position": "Product Support Representative",
-                    "link": "https://remoteok.com/remote-jobs/remote-product-support-representative-dropbox-1139532"
+                    "position": "Professional Services Associate Project Manager (Remote)",
+                    "link": "https://remoteok.com/remote-jobs/remote-professional-services-associate-project-manager-remote-crowdstrike-1139535"
                 }
             ]
         },
