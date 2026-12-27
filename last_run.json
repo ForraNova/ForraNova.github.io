@@ -1,12 +1,12 @@
 {
-    "last_update": "December 27, 2026 | 03:33 AM",
+    "last_update": "December 27, 2026 | 12:27 PM",
     "status": "Online",
-    "total_found": 6,
+    "total_found": 9,
     "logs": [
-        "[03:33:41] SUCCESS: Machine Learning (3 found)",
-        "[03:33:44] SUCCESS: Front-End / React (3 found)",
-        "[03:33:46] SUCCESS: Writing / Creative (0 found)",
-        "[03:33:48] SUCCESS: Virtual Assistant (0 found)"
+        "[12:27:29] SUCCESS: Machine Learning (3 found)",
+        "[12:27:32] SUCCESS: Front-End / React (3 found)",
+        "[12:27:34] SUCCESS: Writing / Creative (3 found)",
+        "[12:27:37] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -45,7 +45,20 @@
         },
         {
             "query": "Writing / Creative",
-            "jobs": []
+            "jobs": [
+                {
+                    "position": "Lead Copywriter, Performance TV",
+                    "link": "https://jobspresso.co/job/lead-copywriter-performance-tv-hims-and-hers/"
+                },
+                {
+                    "position": "Math Curriculum Designer, Grades 6-12",
+                    "link": "https://jobspresso.co/job/math-curriculum-designer-grades-6-12-ixl-learning/"
+                },
+                {
+                    "position": "Instructional Designer, OSINT Training \u2013 TRM Academy",
+                    "link": "https://jobspresso.co/job/instructional-designer-osint-training-trm-academy-trm-labs/"
+                }
+            ]
         },
         {
             "query": "Virtual Assistant",
