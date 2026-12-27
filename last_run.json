@@ -1,12 +1,12 @@
 {
-    "last_update": "December 26, 2026 | 09:23 PM",
+    "last_update": "December 27, 2026 | 03:33 AM",
     "status": "Online",
-    "total_found": 9,
+    "total_found": 6,
     "logs": [
-        "[21:23:40] SUCCESS: Machine Learning (3 found)",
-        "[21:23:43] SUCCESS: Front-End / React (3 found)",
-        "[21:23:46] SUCCESS: Writing / Creative (3 found)",
-        "[21:23:49] SUCCESS: Virtual Assistant (0 found)"
+        "[03:33:41] SUCCESS: Machine Learning (3 found)",
+        "[03:33:44] SUCCESS: Front-End / React (3 found)",
+        "[03:33:46] SUCCESS: Writing / Creative (0 found)",
+        "[03:33:48] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Director, Federal PPS & Partner Delivery (Remote)",
-                    "link": "https://remoteok.com/remote-jobs/remote-director-federal-pps-partner-delivery-remote-crowdstrike-1139536"
+                    "position": "Content Orchestrator",
+                    "link": "https://remoteok.com/remote-jobs/remote-content-orchestrator-mission-inbox-1139538"
                 },
                 {
-                    "position": "Professional Services Associate Project Manager (Remote)",
-                    "link": "https://remoteok.com/remote-jobs/remote-professional-services-associate-project-manager-remote-crowdstrike-1139535"
+                    "position": "Front End Developer",
+                    "link": "https://remoteok.com/remote-jobs/remote-front-end-developer-cambridge-information-group-1137597"
                 }
             ]
         },
@@ -45,20 +45,7 @@
         },
         {
             "query": "Writing / Creative",
-            "jobs": [
-                {
-                    "position": "Lead Copywriter, Performance TV",
-                    "link": "https://jobspresso.co/job/lead-copywriter-performance-tv-hims-and-hers/"
-                },
-                {
-                    "position": "Math Curriculum Designer, Grades 6-12",
-                    "link": "https://jobspresso.co/job/math-curriculum-designer-grades-6-12-ixl-learning/"
-                },
-                {
-                    "position": "Instructional Designer, OSINT Training \u2013 TRM Academy",
-                    "link": "https://jobspresso.co/job/instructional-designer-osint-training-trm-academy-trm-labs/"
-                }
-            ]
+            "jobs": []
         },
         {
             "query": "Virtual Assistant",
