@@ -1,12 +1,12 @@
 {
-    "last_update": "December 28, 2026 | 10:43 AM",
+    "last_update": "December 28, 2026 | 09:56 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[10:43:21] SUCCESS: Machine Learning (3 found)",
-        "[10:43:24] SUCCESS: Front-End / React (3 found)",
-        "[10:43:26] SUCCESS: Writing / Creative (3 found)",
-        "[10:43:29] SUCCESS: Virtual Assistant (0 found)"
+        "[21:56:23] SUCCESS: Machine Learning (3 found)",
+        "[21:56:26] SUCCESS: Front-End / React (3 found)",
+        "[21:56:28] SUCCESS: Writing / Creative (3 found)",
+        "[21:56:31] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Senior Network Success Manager",
-                    "link": "https://remoteok.com/remote-jobs/remote-senior-network-success-manager-salsify-1139539"
+                    "position": "Senior System Software Engineer - Observability and Telemetry",
+                    "link": "https://remoteok.com/remote-jobs/remote-senior-system-software-engineer-observability-and-telemetry-nvidia-1139561"
                 },
                 {
-                    "position": "Content Orchestrator",
-                    "link": "https://remoteok.com/remote-jobs/remote-content-orchestrator-mission-inbox-1139538"
+                    "position": "Specialist Adoption Architect",
+                    "link": "https://remoteok.com/remote-jobs/remote-specialist-adoption-architect-red-hat-1139560"
                 }
             ]
         },
