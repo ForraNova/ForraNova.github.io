@@ -1,12 +1,12 @@
 {
-    "last_update": "December 28, 2026 | 12:30 AM",
+    "last_update": "December 28, 2026 | 10:43 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[00:30:46] SUCCESS: Machine Learning (3 found)",
-        "[00:30:48] SUCCESS: Front-End / React (3 found)",
-        "[00:30:51] SUCCESS: Writing / Creative (3 found)",
-        "[00:30:54] SUCCESS: Virtual Assistant (0 found)"
+        "[10:43:21] SUCCESS: Machine Learning (3 found)",
+        "[10:43:24] SUCCESS: Front-End / React (3 found)",
+        "[10:43:26] SUCCESS: Writing / Creative (3 found)",
+        "[10:43:29] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Content Orchestrator",
-                    "link": "https://remoteok.com/remote-jobs/remote-content-orchestrator-mission-inbox-1139538"
+                    "position": "Senior Network Success Manager",
+                    "link": "https://remoteok.com/remote-jobs/remote-senior-network-success-manager-salsify-1139539"
                 },
                 {
-                    "position": "Front End Developer",
-                    "link": "https://remoteok.com/remote-jobs/remote-front-end-developer-cambridge-information-group-1137597"
+                    "position": "Content Orchestrator",
+                    "link": "https://remoteok.com/remote-jobs/remote-content-orchestrator-mission-inbox-1139538"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Content & Communications Manager",
+                    "link": "https://jobspresso.co/job/content-and-communications-manager-safebreach/"
+                },
+                {
                     "position": "Lead Copywriter, Performance TV",
                     "link": "https://jobspresso.co/job/lead-copywriter-performance-tv-hims-and-hers/"
                 },
                 {
                     "position": "Math Curriculum Designer, Grades 6-12",
                     "link": "https://jobspresso.co/job/math-curriculum-designer-grades-6-12-ixl-learning/"
-                },
-                {
-                    "position": "Instructional Designer, OSINT Training \u2013 TRM Academy",
-                    "link": "https://jobspresso.co/job/instructional-designer-osint-training-trm-academy-trm-labs/"
                 }
             ]
         },
