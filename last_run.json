@@ -1,12 +1,12 @@
 {
-    "last_update": "December 28, 2026 | 09:56 PM",
+    "last_update": "December 29, 2026 | 05:24 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[21:56:23] SUCCESS: Machine Learning (3 found)",
-        "[21:56:26] SUCCESS: Front-End / React (3 found)",
-        "[21:56:28] SUCCESS: Writing / Creative (3 found)",
-        "[21:56:31] SUCCESS: Virtual Assistant (0 found)"
+        "[05:24:05] SUCCESS: Machine Learning (3 found)",
+        "[05:24:08] SUCCESS: Front-End / React (3 found)",
+        "[05:24:10] SUCCESS: Writing / Creative (3 found)",
+        "[05:24:14] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Senior System Software Engineer - Observability and Telemetry",
-                    "link": "https://remoteok.com/remote-jobs/remote-senior-system-software-engineer-observability-and-telemetry-nvidia-1139561"
+                    "position": "Marketing Analytics Manager",
+                    "link": "https://remoteok.com/remote-jobs/remote-marketing-analytics-manager-keeper-security-1139566"
                 },
                 {
-                    "position": "Specialist Adoption Architect",
-                    "link": "https://remoteok.com/remote-jobs/remote-specialist-adoption-architect-red-hat-1139560"
+                    "position": "Analyst Relations Manager",
+                    "link": "https://remoteok.com/remote-jobs/remote-analyst-relations-manager-rubrik-job-board-1139565"
                 }
             ]
         },
