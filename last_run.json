@@ -1,12 +1,12 @@
 {
-    "last_update": "December 29, 2026 | 05:24 AM",
+    "last_update": "December 29, 2026 | 02:20 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[05:24:05] SUCCESS: Machine Learning (3 found)",
-        "[05:24:08] SUCCESS: Front-End / React (3 found)",
-        "[05:24:10] SUCCESS: Writing / Creative (3 found)",
-        "[05:24:14] SUCCESS: Virtual Assistant (0 found)"
+        "[14:19:58] SUCCESS: Machine Learning (3 found)",
+        "[14:20:01] SUCCESS: Front-End / React (3 found)",
+        "[14:20:03] SUCCESS: Writing / Creative (3 found)",
+        "[14:20:07] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Marketing Analytics Manager",
-                    "link": "https://remoteok.com/remote-jobs/remote-marketing-analytics-manager-keeper-security-1139566"
+                    "position": "Accountant- Netsuite",
+                    "link": "https://remoteok.com/remote-jobs/remote-accountant-netsuite-uvation-1139568"
                 },
                 {
-                    "position": "Analyst Relations Manager",
-                    "link": "https://remoteok.com/remote-jobs/remote-analyst-relations-manager-rubrik-job-board-1139565"
+                    "position": "Marketing Analytics Manager",
+                    "link": "https://remoteok.com/remote-jobs/remote-marketing-analytics-manager-keeper-security-1139566"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "French Creative UI and Marketing Linguist",
+                    "link": "https://jobspresso.co/job/french-creative-ui-and-marketing-linguist-welo-global/"
+                },
+                {
                     "position": "Content & Communications Manager",
                     "link": "https://jobspresso.co/job/content-and-communications-manager-safebreach/"
                 },
                 {
                     "position": "Lead Copywriter, Performance TV",
                     "link": "https://jobspresso.co/job/lead-copywriter-performance-tv-hims-and-hers/"
-                },
-                {
-                    "position": "Math Curriculum Designer, Grades 6-12",
-                    "link": "https://jobspresso.co/job/math-curriculum-designer-grades-6-12-ixl-learning/"
                 }
             ]
         },
