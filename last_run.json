@@ -1,12 +1,12 @@
 {
-    "last_update": "December 30, 2026 | 01:30 PM",
+    "last_update": "December 30, 2026 | 09:05 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[13:30:38] SUCCESS: Machine Learning (3 found)",
-        "[13:30:40] SUCCESS: Front-End / React (3 found)",
-        "[13:30:43] SUCCESS: Writing / Creative (3 found)",
-        "[13:30:47] SUCCESS: Virtual Assistant (0 found)"
+        "[21:05:10] SUCCESS: Machine Learning (3 found)",
+        "[21:05:12] SUCCESS: Front-End / React (3 found)",
+        "[21:05:15] SUCCESS: Writing / Creative (3 found)",
+        "[21:05:18] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Sales Engineering Director - Emerging Markets",
-                    "link": "https://remoteok.com/remote-jobs/remote-sales-engineering-director-emerging-markets-zscaler-1139589"
+                    "position": "NA Commercial Head, Marketing Effectiveness",
+                    "link": "https://remoteok.com/remote-jobs/remote-na-commercial-head-marketing-effectiveness-nielseniq-1139607"
                 },
                 {
-                    "position": "Regional Director Enterprise",
-                    "link": "https://remoteok.com/remote-jobs/remote-regional-director-enterprise-zscaler-1139588"
+                    "position": "Practice Growth Specialist",
+                    "link": "https://remoteok.com/remote-jobs/remote-practice-growth-specialist-fullscript-1139604"
                 }
             ]
         },
