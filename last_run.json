@@ -1,12 +1,12 @@
 {
-    "last_update": "December 30, 2026 | 04:17 AM",
+    "last_update": "December 30, 2026 | 01:30 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[04:16:56] SUCCESS: Machine Learning (3 found)",
-        "[04:16:58] SUCCESS: Front-End / React (3 found)",
-        "[04:17:01] SUCCESS: Writing / Creative (3 found)",
-        "[04:17:04] SUCCESS: Virtual Assistant (0 found)"
+        "[13:30:38] SUCCESS: Machine Learning (3 found)",
+        "[13:30:40] SUCCESS: Front-End / React (3 found)",
+        "[13:30:43] SUCCESS: Writing / Creative (3 found)",
+        "[13:30:47] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Insider Threat Investigator",
-                    "link": "https://remoteok.com/remote-jobs/remote-insider-threat-investigator-robinhood-1139587"
+                    "position": "Sales Engineering Director - Emerging Markets",
+                    "link": "https://remoteok.com/remote-jobs/remote-sales-engineering-director-emerging-markets-zscaler-1139589"
                 },
                 {
-                    "position": "Lead Salesforce Developer",
-                    "link": "https://remoteok.com/remote-jobs/remote-lead-salesforce-developer-fundingo-1139586"
+                    "position": "Regional Director Enterprise",
+                    "link": "https://remoteok.com/remote-jobs/remote-regional-director-enterprise-zscaler-1139588"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "VP, Strategic Communications",
+                    "link": "https://jobspresso.co/job/vp-strategic-communications-lumin-digital/"
+                },
+                {
                     "position": "French Creative UI and Marketing Linguist",
                     "link": "https://jobspresso.co/job/french-creative-ui-and-marketing-linguist-welo-global/"
                 },
                 {
                     "position": "Content & Communications Manager",
                     "link": "https://jobspresso.co/job/content-and-communications-manager-safebreach/"
-                },
-                {
-                    "position": "Lead Copywriter, Performance TV",
-                    "link": "https://jobspresso.co/job/lead-copywriter-performance-tv-hims-and-hers/"
                 }
             ]
         },
