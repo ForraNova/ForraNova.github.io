@@ -1,12 +1,12 @@
 {
-    "last_update": "December 31, 2026 | 01:36 AM",
+    "last_update": "December 31, 2026 | 10:04 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[01:36:37] SUCCESS: Machine Learning (3 found)",
-        "[01:36:40] SUCCESS: Front-End / React (3 found)",
-        "[01:36:43] SUCCESS: Writing / Creative (3 found)",
-        "[01:36:46] SUCCESS: Virtual Assistant (0 found)"
+        "[10:03:52] SUCCESS: Machine Learning (3 found)",
+        "[10:03:55] SUCCESS: Front-End / React (3 found)",
+        "[10:03:57] SUCCESS: Writing / Creative (3 found)",
+        "[10:04:00] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Solutions Architect - Financial Services",
-                    "link": "https://remoteok.com/remote-jobs/remote-solutions-architect-financial-services-gitlab-1139612"
+                    "position": "Sr. Manager, Core Operations",
+                    "link": "https://remoteok.com/remote-jobs/remote-sr-manager-core-operations-samsara-1139615"
                 },
                 {
-                    "position": "Enterprise Account Director, Department of Defense",
-                    "link": "https://remoteok.com/remote-jobs/remote-enterprise-account-director-department-of-defense-yubico-inc-1139611"
+                    "position": "Account Executive, Commercial - Private Equity",
+                    "link": "https://remoteok.com/remote-jobs/remote-account-executive-commercial-private-equity-zscaler-1139614"
                 }
             ]
         },
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
-                    "position": "VP, Strategic Communications",
-                    "link": "https://jobspresso.co/job/vp-strategic-communications-lumin-digital/"
+                    "position": "(Fluent English and Ukrainian) Content Writer",
+                    "link": "https://jobspresso.co/job/fluent-english-and-ukrainian-content-writer-supportyourapp/"
                 },
                 {
-                    "position": "French Creative UI and Marketing Linguist",
-                    "link": "https://jobspresso.co/job/french-creative-ui-and-marketing-linguist-welo-global/"
+                    "position": "Sr. Proposal Lead",
+                    "link": "https://jobspresso.co/job/sr-proposal-lead-rightway/"
                 },
                 {
-                    "position": "Content & Communications Manager",
-                    "link": "https://jobspresso.co/job/content-and-communications-manager-safebreach/"
+                    "position": "Senior Copywriter",
+                    "link": "https://jobspresso.co/job/senior-copywriter-talkiatry/"
                 }
             ]
         },
