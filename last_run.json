@@ -1,12 +1,12 @@
 {
-    "last_update": "December 31, 2026 | 10:04 AM",
+    "last_update": "December 31, 2026 | 07:20 PM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[10:03:52] SUCCESS: Machine Learning (3 found)",
-        "[10:03:55] SUCCESS: Front-End / React (3 found)",
-        "[10:03:57] SUCCESS: Writing / Creative (3 found)",
-        "[10:04:00] SUCCESS: Virtual Assistant (0 found)"
+        "[19:20:19] SUCCESS: Machine Learning (3 found)",
+        "[19:20:22] SUCCESS: Front-End / React (3 found)",
+        "[19:20:25] SUCCESS: Writing / Creative (3 found)",
+        "[19:20:28] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Sr. Manager, Core Operations",
-                    "link": "https://remoteok.com/remote-jobs/remote-sr-manager-core-operations-samsara-1139615"
+                    "position": "Cybersecurity AI Product Engineer, Software Enterprise Products",
+                    "link": "https://remoteok.com/remote-jobs/remote-cybersecurity-ai-product-engineer-software-enterprise-products-nvidia-1139622"
                 },
                 {
-                    "position": "Account Executive, Commercial - Private Equity",
-                    "link": "https://remoteok.com/remote-jobs/remote-account-executive-commercial-private-equity-zscaler-1139614"
+                    "position": "Senior Perception Software Engineer",
+                    "link": "https://remoteok.com/remote-jobs/remote-senior-perception-software-engineer-nvidia-1139621"
                 }
             ]
         },
