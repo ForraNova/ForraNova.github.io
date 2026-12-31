@@ -1,12 +1,12 @@
 {
-    "last_update": "December 30, 2026 | 09:05 PM",
+    "last_update": "December 31, 2026 | 01:36 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[21:05:10] SUCCESS: Machine Learning (3 found)",
-        "[21:05:12] SUCCESS: Front-End / React (3 found)",
-        "[21:05:15] SUCCESS: Writing / Creative (3 found)",
-        "[21:05:18] SUCCESS: Virtual Assistant (0 found)"
+        "[01:36:37] SUCCESS: Machine Learning (3 found)",
+        "[01:36:40] SUCCESS: Front-End / React (3 found)",
+        "[01:36:43] SUCCESS: Writing / Creative (3 found)",
+        "[01:36:46] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "NA Commercial Head, Marketing Effectiveness",
-                    "link": "https://remoteok.com/remote-jobs/remote-na-commercial-head-marketing-effectiveness-nielseniq-1139607"
+                    "position": "Solutions Architect - Financial Services",
+                    "link": "https://remoteok.com/remote-jobs/remote-solutions-architect-financial-services-gitlab-1139612"
                 },
                 {
-                    "position": "Practice Growth Specialist",
-                    "link": "https://remoteok.com/remote-jobs/remote-practice-growth-specialist-fullscript-1139604"
+                    "position": "Enterprise Account Director, Department of Defense",
+                    "link": "https://remoteok.com/remote-jobs/remote-enterprise-account-director-department-of-defense-yubico-inc-1139611"
                 }
             ]
         },
