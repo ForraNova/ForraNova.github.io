@@ -1,12 +1,12 @@
 {
-    "last_update": "December 31, 2026 | 07:20 PM",
+    "last_update": "January 01, 2027 | 01:49 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[19:20:19] SUCCESS: Machine Learning (3 found)",
-        "[19:20:22] SUCCESS: Front-End / React (3 found)",
-        "[19:20:25] SUCCESS: Writing / Creative (3 found)",
-        "[19:20:28] SUCCESS: Virtual Assistant (0 found)"
+        "[01:49:45] SUCCESS: Machine Learning (3 found)",
+        "[01:49:48] SUCCESS: Front-End / React (3 found)",
+        "[01:49:50] SUCCESS: Writing / Creative (3 found)",
+        "[01:49:53] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -17,12 +17,12 @@
                     "link": "https://remoteok.com/remote-jobs/remote-enterprise-sales-development-representative-toptal-1137451"
                 },
                 {
-                    "position": "Cybersecurity AI Product Engineer, Software Enterprise Products",
-                    "link": "https://remoteok.com/remote-jobs/remote-cybersecurity-ai-product-engineer-software-enterprise-products-nvidia-1139622"
+                    "position": "Applied AI Solution Architect (Remote Opportunity)",
+                    "link": "https://remoteok.com/remote-jobs/remote-applied-ai-solution-architect-remote-opportunity-vetsez-1139624"
                 },
                 {
-                    "position": "Senior Perception Software Engineer",
-                    "link": "https://remoteok.com/remote-jobs/remote-senior-perception-software-engineer-nvidia-1139621"
+                    "position": "Cybersecurity AI Product Engineer, Software Enterprise Products",
+                    "link": "https://remoteok.com/remote-jobs/remote-cybersecurity-ai-product-engineer-software-enterprise-products-nvidia-1139622"
                 }
             ]
         },
