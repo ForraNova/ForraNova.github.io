@@ -1,12 +1,12 @@
 {
-    "last_update": "January 02, 2027 | 01:51 AM",
+    "last_update": "January 02, 2027 | 09:51 AM",
     "status": "Online",
     "total_found": 9,
     "logs": [
-        "[01:51:05] SUCCESS: Machine Learning (3 found)",
-        "[01:51:08] SUCCESS: Front-End / React (3 found)",
-        "[01:51:10] SUCCESS: Writing / Creative (3 found)",
-        "[01:51:13] SUCCESS: Virtual Assistant (0 found)"
+        "[09:50:52] SUCCESS: Machine Learning (3 found)",
+        "[09:50:55] SUCCESS: Front-End / React (3 found)",
+        "[09:50:58] SUCCESS: Writing / Creative (3 found)",
+        "[09:51:01] SUCCESS: Virtual Assistant (0 found)"
     ],
     "findings": [
         {
@@ -47,16 +47,16 @@
             "query": "Writing / Creative",
             "jobs": [
                 {
+                    "position": "Sr. Content Strategist",
+                    "link": "https://jobspresso.co/job/sr-content-strategist-abbott/"
+                },
+                {
                     "position": "Knowledge Base & Content Program Manager",
                     "link": "https://jobspresso.co/job/knowledge-base-and-content-program-manager-imprint/"
                 },
                 {
                     "position": "(Fluent English and Ukrainian) Content Writer",
                     "link": "https://jobspresso.co/job/fluent-english-and-ukrainian-content-writer-supportyourapp/"
-                },
-                {
-                    "position": "Sr. Proposal Lead",
-                    "link": "https://jobspresso.co/job/sr-proposal-lead-rightway/"
                 }
             ]
         },
